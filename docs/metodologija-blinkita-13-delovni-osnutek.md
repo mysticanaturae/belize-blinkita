@@ -137,11 +137,11 @@ Lillyjeva/Ptolemajeva tabela se pri vodi razlikuje: Mars vlada vodi tako podnevi
 ### 8.2 Aspekti, orbisi in gibanje
 
 - Shranimo natančno kotno razdaljo med telesoma in tradicionalno razmerje znamenj kot ločena podatka.
-- Osnovni glavni aspekti: konjunkcija, sekstil, kvadrat, trigon in opozicija.
-- Lilly obravnava tudi manjše aspekte, med njimi 30°, 45°, 72°, 135° in 144°; vzporednice deklinacije so drug ločen izračun.
-- Ena Lillyjeva orb tabela uporablja Sonce 15°, Luno 12°, Merkur/Venero/Mars 7° ter Jupiter/Saturn 9°. Pri metodi »polovica vsote orbov« se prag za par teles izračuna iz obeh izbranih orbov. Izdaje in prenosi tabel se lahko razlikujejo; aplikacija mora shraniti izbrano različico.
-- Aplikativno/separativno stanje zahteva hitrost in smer gibanja obeh teles. Prejšnje ročne oznake so preliminarne, dokler jih ne preračuna izbrani ephemeridni vir.
-- Aspekti se v primerjalnem delu najprej računajo v jasno izbranem 12-tropskem okviru. Pravilo za aspekte v Blinkita 13 ostaja odprto.
+- Lilly imenuje pet najmočnejših aspektov sekstil (60°), kvadrat (90°), trigon (120°), opozicija (180°) in konjunkcija (0°, ki jo označi kot aspekt v širšem, nekoliko nepravilnem pomenu). Manjše aspekte omenja ločeno; deklinacijske vzporednice so drug izračun.
+- Lillyjeva razprava na str. 107 navaja tabelo orbov po dveh avtoritetah, zato je ne smemo skrajšati na eno univerzalno številčno tabelo. Njegovi primeri v istem poglavju uporabljajo npr. polovico Saturnovega orba 5° in Venere 4°; drugje polovico Jupitrovega 4°30′ ter Sončevo 7°30′ in Lunino 6°. Izbrano kolono/izdajo je treba dokumentirati.
+- Pri platickem aspektu se odstopanje od natančnega kota presoja z vsoto polovic orbov obeh planetov. Prag para je zato odvisen od izbranih planetarnih orbov, ne en sam stalni orbis za vse aspekte.
+- Aplikacija pomeni, da se planeti po dejanskem smernem gibanju približujejo natančnemu aspektu; separacija se začne po njegovi perfekciji in se nadaljuje, dokler telesi nista izven območja skupnega orba. Lilly opisuje tudi izjeme pri retrogradnosti in razlikuje vrste aplikacije, zato samo trenutna kotna razdalja ne zadošča. Izračun zahteva položaj in hitrost obeh teles skozi čas.
+- Aspekti se v primerjalnem delu najprej računajo v jasno izbranem 12-tropskem okviru. Pravilo za aspekte v Blinkita 13 ostaja odprto; geometrija, znamenjska konfiguracija in interpretacija se hranijo ločeno.
 
 ### 8.3 Antiscia in vzporednice deklinacije
 
@@ -194,6 +194,7 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 
 - Ptolemy, Tetrabiblos I.7, sekta in Merkur: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html
 - Lilly, sprejem in izrazi tradicionalne astrologije: https://zodiac.stream/library/lilly/21-of-severall-termes-aspects-words-of-art-accidents-and-other-materiall/
+- Lilly, *Christian Astrology*, Book I, Chapter XIX, str. 105–110: glavni aspekti, tabela orbov, aplikacija in separacija: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-19/
 - Lilly, antiscije: https://zodiac.stream/library/lilly/17-of-the-twelve-signes-of-the-zodiack-and-their-manifold-divisions/
 - Skyscript, zgodovinske različice trojnosti: https://www.skyscript.co.uk/triplicities.html
 - Lilly, narava in pomeni hiš: https://www.skyscript.co.uk/lilly_houses.html
