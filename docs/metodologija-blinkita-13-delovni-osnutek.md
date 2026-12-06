@@ -161,7 +161,7 @@ Lillyjeva/Ptolemajeva tabela se pri vodi razlikuje: Mars vlada vodi tako podnevi
 
 **Delovni podpis:** voda → ogenj → eter, opisan kot zaznava → preobrazba → integracija. Enakomerne uteži 1/3 so le računski predlog; še niso potrjene kot končna formula.
 
-**Delovna nočna trojica:** Mars (voda), Jupiter (ogenj), Kiron (eter). Za dnevno karto bi se v ognjeni veji uporabilo Sonce. To je hibridna Blinkita nadgradnja tradicionalnih analogij, ne zgodovinsko pravilo.
+**Delovna nočna trojica:** Mars (voda), Jupiter (ogenj), Kiron (eter). Dnevna različica je odvisna od izbrane analogije: v Lillyjevi/Ptolemajevi tabeli ostane vodni vladar Mars, ognjeni pa postane Sonce; v Dorotejevi tabeli je dnevni vodni vladar Venera, Mars drugi in Luna sodelujoča. Izbira med tema hibridnima Blinkita različicama ni zaključena. Nobena ni zgodovinsko pravilo za Ophiuchusa.
 
 ## 10. Astronomska primerjava in kakovost podatkov
 
