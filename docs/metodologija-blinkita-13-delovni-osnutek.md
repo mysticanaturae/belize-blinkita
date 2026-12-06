@@ -105,3 +105,86 @@ Ne prenašamo samodejno tradicionalnih dostojanstev iz tropskega znamenja v astr
 - William Lilly, *Christian Astrology*, trojnosti in dostojanstva: https://www.fortunetelling.link/Astrology/Christian_Astrology_1-2.pdf#page=66
 - William Lilly, hišna področja: https://www.skyscript.co.uk/lilly_houses.html
 
+
+## 8. Doslej pregledani tradicionalni moduli
+
+### 8.1 Sekta, dostojanstva in trojnosti
+
+**Zgodovinsko:** sekta je dnevna ali nočna razvrstitev karte glede na Sonce nad oziroma pod obzorjem. Merkur je spremenljiv: Ptolemaj ga uvršča v dnevno sekto kot jutranjo zvezdo in v nočno kot večerno.
+
+Lillyjeva trojnostna tabela za dostojanstva:
+
+| Element | Dnevni vladar | Nočni vladar |
+|---|---|---|
+| Ogenj | Sonce | Jupiter |
+| Zemlja | Venera | Luna |
+| Zrak | Saturn | Merkur |
+| Voda | Mars | Mars |
+
+Dorotejeva trojnostna shema uporablja tri vladarje na element in se v nekaterih trojnostih razlikuje od Lillyja/Ptolemaja; te različice je treba hraniti ločeno. Zlasti vodne trojnosti ne poenostavimo v eno univerzalno tabelo.
+
+**Pravilo razlage:** bistvena dostojanstva se beležijo ločeno (domicil, eksaltacija, trojnost, termin, dekan). Sprejem oziroma medsebojna recepcija se ne razume kot samodejno izničenje izgona, padca ali drugih šibkosti.
+
+### 8.2 Aspekti, orbisi in gibanje
+
+- Shranimo natančno kotno razdaljo med telesoma in tradicionalno razmerje znamenj kot ločena podatka.
+- Osnovni glavni aspekti: konjunkcija, sekstil, kvadrat, trigon in opozicija.
+- Lilly obravnava tudi manjše aspekte, med njimi 30°, 45°, 72°, 135° in 144°; vzporednice deklinacije so drug ločen izračun.
+- Ena Lillyjeva orb tabela uporablja Sonce 15°, Luno 12°, Merkur/Venero/Mars 7° ter Jupiter/Saturn 9°. Pri metodi »polovica vsote orbov« se prag za par teles izračuna iz obeh izbranih orbov. Izdaje in prenosi tabel se lahko razlikujejo; aplikacija mora shraniti izbrano različico.
+- Aplikativno/separativno stanje zahteva hitrost in smer gibanja obeh teles. Prejšnje ročne oznake so preliminarne, dokler jih ne preračuna izbrani ephemeridni vir.
+- Aspekti se v primerjalnem delu najprej računajo v jasno izbranem 12-tropskem okviru. Pravilo za aspekte v Blinkita 13 ostaja odprto.
+
+### 8.3 Antiscia in vzporednice deklinacije
+
+- Lillyjeva antiscija je zrcaljenje glede na solsticijski osi; v tropski dolžini delovni zapis je (180° − λ) mod 360°. Protiantiscia je antiscija, pomaknjena za 180°.
+- Antiscije ohranimo kot ločeno tradicionalno tehniko. Njihovo preslikavo na Blinkita 13 še določimo.
+- Deklinacijska vzporednica je bližina deklinacij; ne pripišemo ji univerzalnega orbisa, če ga izbrani vir ne določa.
+
+### 8.4 Recepcija, dispozitorji in vladarji
+
+- Recepcijo določimo po izrecno izbrani tabeli bistvenih dostojanstev in jo ločimo od dispozitorja.
+- Dispozitorske verige oziroma zanke hranimo kot opisno strukturo; ne nadomestijo dostojanstev, sekte ali aspektov.
+- Tradicionalne dispozitorske povezave za 12 znamenj se ne preslikajo samodejno na Ophiuchus. Za 13. sektor so potrebna ločena, označena pravila.
+
+## 9. Ophiuchus — stanje pravil
+
+**Dogovorjena simbolna plast Blinkita:** Kiron je simbolni vladar Ophiuchusa. To ni trditev o Lillyjevi ali antični tradicionalni vladavini.
+
+**Delovni podpis:** voda → ogenj → eter, opisan kot zaznava → preobrazba → integracija. Enakomerne uteži 1/3 so le računski predlog; še niso potrjene kot končna formula.
+
+**Delovna nočna trojica:** Mars (voda), Jupiter (ogenj), Kiron (eter). Za dnevno karto bi se v ognjeni veji uporabilo Sonce. To je hibridna Blinkita nadgradnja tradicionalnih analogij, ne zgodovinsko pravilo.
+
+## 10. Astronomska primerjava in kakovost podatkov
+
+- IAU-ozvezdje in ekliptični sektor sta sorodna, vendar ne istovetna podatka. Uradna IAU-ozvezdna pripadnost se določi na nebesni krogli; ekliptični sektor je položaj vzdolž ekliptike.
+- JPL Horizons je bil uporabljen kot neodvisna primerjava položajev za rojstni trenutek. Primerjava je pokazala, da je treba pred spremembo kalkulatorja izrecno uskladiti epoho, precesijo, geocentrični/topocentrični položaj in vrsto ekliptične longitude.
+- Trenutne meje v aplikaciji so zapisane v fiksni tabeli J2000. Pred nadgradnjo se dokumentira, kako se izračunani položaji pretvarjajo v ta okvir ali kako se meje pretvorijo v okvir datuma.
+- Kadar je planet blizu meje, se shrani kotna razdalja do meje in oznaka negotovosti; sektorja ne razglasimo za natančnejšega, kot dopušča izbrani vir.
+- Rezultati osebne rojstne karte in uporabničina rojstna ura ne sodijo v javno metodološko stran brez izrecnega dovoljenja.
+
+## 11. Statusni register in odprte odločitve
+
+Vsak kos v enciklopediji in aplikaciji dobi eno oznako:
+
+- **ASTRONOMSKA OSNOVA** — izračunljiv položaj, koordinatni okvir ali uradna meja.
+- **ZGODOVINSKI VIR** — pravilo določene tradicije in vira.
+- **PRAVILO BLINKITA** — izrecna oblikovalska odločitev novega sistema.
+- **DELOVNI PREDLOG** — še ni potrjen ali dokončno utežen.
+- **ODPRTO** — zahteva primerjavo, vir ali uporabničino končno odločitev.
+
+Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
+
+1. Enoten efemeridni standard in pravilo geocentrično/topocentrično za posamezne prikaze.
+2. Ali in kako se Lillyjevi aspekti, dostojanstva, recepcije ter antiscia prilagodijo 13 sektorjem.
+3. Končna imena in meje vseh 13 življenjskih področij, zlasti razločitev 13. hiše od 6., 8. in 12.
+4. Uteži elementarnega podpisa Ophiuchusa in status trojice Mars/Jupiter/Sonce/Kiron.
+5. Končni izvorni opis vsake tehnike in izbrane izdaje tabel.
+6. Zasebna kartna analiza za uporabničin primer, ločena od javnih pravil in strani.
+
+## 12. Razširjeni viri za enciklopedijo
+
+- Ptolemy, Tetrabiblos I.7, sekta in Merkur: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html
+- Lilly, sprejem in izrazi tradicionalne astrologije: https://zodiac.stream/library/lilly/21-of-severall-termes-aspects-words-of-art-accidents-and-other-materiall/
+- Lilly, antiscije: https://zodiac.stream/library/lilly/17-of-the-twelve-signes-of-the-zodiack-and-their-manifold-divisions/
+- Skyscript, zgodovinske različice trojnosti: https://www.skyscript.co.uk/triplicities.html
+- Lilly, narava in pomeni hiš: https://www.skyscript.co.uk/lilly_houses.html
