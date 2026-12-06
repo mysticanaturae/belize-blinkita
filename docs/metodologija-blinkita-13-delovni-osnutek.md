@@ -121,7 +121,16 @@ Lillyjeva trojnostna tabela za dostojanstva:
 | Zrak | Saturn | Merkur |
 | Voda | Mars | Mars |
 
-Dorotejeva trojnostna shema uporablja tri vladarje na element in se v nekaterih trojnostih razlikuje od Lillyja/Ptolemaja; te različice je treba hraniti ločeno. Zlasti vodne trojnosti ne poenostavimo v eno univerzalno tabelo.
+Dorotejeva trojnostna shema uporablja dnevnega, nočnega in sodelujočega vladarja. Njena delovna tabela je:
+
+| Element | Dan | Noč | Sodelujoči |
+|---|---|---|---|
+| Ogenj | Sonce | Jupiter | Saturn |
+| Zemlja | Venera | Luna | Mars |
+| Zrak | Saturn | Merkur | Jupiter |
+| Voda | Venera | Mars | Luna |
+
+Lillyjeva/Ptolemajeva tabela se pri vodi razlikuje: Mars vlada vodi tako podnevi kot ponoči; sodelujočega vladarja ta tabela ne vključuje. Tabeli hranimo ločeno in vedno zapišemo, katero uporabimo.
 
 **Pravilo razlage:** bistvena dostojanstva se beležijo ločeno (domicil, eksaltacija, trojnost, termin, dekan). Sprejem oziroma medsebojna recepcija se ne razume kot samodejno izničenje izgona, padca ali drugih šibkosti.
 
