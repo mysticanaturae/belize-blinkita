@@ -587,3 +587,17 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 
 Viri: Lilly, *Christian Astrology* III.143, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-143/ ; horarni II.77–78, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-77/ in https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-78/ ; Artemidor, *Oneirocritica* I.1, https://www.attalus.org/translate/artemidorus.html ; sodobna akademska obravnava, https://academic.oup.com/book/40085 .
 
+
+
+### 8.29 Dom, bivališče, zemljišče in pripadnost kraju
+
+**Valens — dom in sprememba kraja:** v *Anthology* IV.12 4. mesto poveže z mestom, hišo, imetjem, bivališči, preobrati in spremembami kraja; na istem seznamu navede tudi otroke in starejše osebe. II.2 pri uporabi »dvanajstih obratov« razporedi teme glede na izhodiščno osebo, zato se pomen mesta spreminja glede na to, čigavo življenje opazujemo. Ne moremo ga skrajšati na psihološki pojem »notranjih korenin«.
+
+**Lilly — fizični in pravni pomen četrte hiše:** *Christian Astrology* I.7 našteva očeta, zemljišče, hiše in posestva, dediščino, obdelavo zemlje, skrite zaklade, mesta, stare domove, vrtove, polja in naravo zemljišča. Book II uporablja 4. hišo pri konkretnih vprašanjih o nakupu ali kakovosti hiše/zemlje; to je horarno vprašanje, ne natalna trditev o tem, koliko se bo nekdo selil. V natalnih poglavjih III.122–126 pa ločeno obravnava mater, očeta, njuno razmerje in odnos staršev do domačina.
+
+**Prekrivanje, ne enačenje:** stara 4. hiša združuje starša, dom, zemljišče, dediščino, mesto in konec zadeve. Za Blinkitin katalog jih obravnavamo kot povezana, vendar ločena življenjska področja. Selitev kot potovalni dogodek ostane pri travel modulu; dolgoročna nastanitev in občutek pripadnosti kraju sta druga vprašanji. Lastništvo/premoženje se ne enači z občutkom doma.
+
+**Blinkita 13 — predlog:** ločimo (1) vsakodnevni dom in bivanjsko okolje, (2) dolgoročno naselitev ter povezanost s krajem, (3) zemljišče/nepremičnino in pravno lastništvo ter (4) širše družinske korenine. To je nova uredniška struktura. Še nismo odločili, ali so to podteme ene Blinkitine hiše ali več ločenih področij; ne preslikamo jih samodejno na četrto od 13 hiš.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.2, https://zodiac.stream/library/valens/151-2-on-the-twelve-turning-for-the-topic-of-action-and-inaction/ ; Lilly, *Christian Astrology* I.7, https://zodiac.stream/library/lilly/8-of-the-twelve-houses-their-nature-and-signification/ ; natalni starši III.122–126: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-126/ ; horarna vprašanja o hiši/zemlji, Book II, https://tianmu.org/good-work-library/aquarian/occult-revival-and-neo-hermeticism/an-introduction-to-astrology-william-lilly .
+
