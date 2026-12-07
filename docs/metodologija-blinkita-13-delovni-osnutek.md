@@ -325,3 +325,21 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Lilly/Zadkiel, *An Introduction to Astrology*, revidirana izdaja 1852, definicija »zodiacal parallel« in uredniška opomba: https://tianmu.org/good-work-library/aquarian/occult-revival-and-neo-hermeticism/an-introduction-to-astrology-william-lilly
 - Skyscript, zgodovinske različice trojnosti: https://www.skyscript.co.uk/triplicities.html
 - Lilly, narava in pomeni hiš: https://www.skyscript.co.uk/lilly_houses.html
+
+
+## 8.11 Preživetje, pridobivanje in potovanja: loti ter mesta
+
+Ta sklop loči izračunane lote od hišnih mest, ki jih avtor razlaga glede na Lot Fortune. Zgodovinski viri ne dajejo ene same univerzalne formule za »bogastvo« ali »potovanja«.
+
+- **Lot preživetja (Livelihood):** Dorotej in Hephaistio navajata izračun, pri katerem se razdalja od vladarja drugega mesta do začetka drugega mesta prenese od Ascendenta. Chris Brennan opozarja, da smer in razumevanje začetne točke temeljita tudi na uredniški razlagi; formule ne obračamo samodejno glede na dnevno/nočno karto.
+- **Mesto pridobivanja pri Valensu:** 11. mesto, šteto od Lota Fortune, je »pridobivalno« in povezano s premoženjem. To je izpeljano mesto glede na Fortune, ne dodatna izračunana točka z lastnim lokom.
+- **Lot tujih dežel pri Valensu:** razdalja od Saturna do Marsa se projicira od Ascendenta; isti odlomek obravnava tudi konfiguracije in časovno sprožanje potovanj. Ta točka je v prevodu označena kot Lot tujih dežel/potovanja; ne enačimo je brez pojasnila z vsakim poznejšim »Lotom potovanja«.
+- **Poznejša tradicija:** Abū Maʿshar in al-Qabīsī prenašata drugačen Lot tujega potovanja: razdalja od vladarja devetega znamenja do stopinje devetega mesta, projicirana od Ascendenta, podnevi in ponoči enako. V isti zbirki je Lot navigacije z drugo, sektorsko obrnjeno formulo. To je ločena zgodovinska veja.
+
+**Odprto za Blinkita 13:** lotov še ne razglašamo za astronomske koordinate niti jih ne preslikujemo v 13 neenakih sektorjev. Najprej moramo določiti, ali zodiakalni lok merimo po tropski dolžini ali po dejanskem ekliptičnem loku sektorjev; preveriti projekcijo in meje z neodvisnimi primeri; ter ločeno določiti, kako se 13 hiš uporablja pri štetju iz Fortune. Do takrat so to primerjalni tradicionalni izračuni, ne potrjena pravila Blinkita 13.
+
+Viri:
+- Vettius Valens, *Anthology* II.20, 11. mesto od Fortune: https://zodiac.stream/library/valens/45-20-on-the-11th-place-of-fortune-toward-happiness/
+- Vettius Valens, *Anthology* II.29, potovanja in Lot tujih dežel: https://zodiac.stream/library/valens/54-29-on-travel-abroad/
+- Dorotej/Hephaistio, Lot preživetja (sekundarni pregled z navedbo odlomkov): https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=559
+- Abū Maʿshar in al-Qabīsī, *Introductions to Astrology*, VI.2.31–32: https://agriculturaceleste.com/wp-content/uploads/2025/06/Introductions-to-Traditional-Astrology-Abu-Ma-Shar-Al-Qabisi-B-Dykes-Ed.pdf#page=164
