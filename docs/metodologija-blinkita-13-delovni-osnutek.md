@@ -442,3 +442,20 @@ Viri:
 - Lilly, *Christian Astrology* III.109, Wit or Understanding: https://krasiancientastrology.com/wp-content/uploads/2016/11/CA-III.pdf#page=57
 - Lilly, *Christian Astrology* II, horarno vprašanje o znanju: https://zodiac.stream/library/lilly/77-if-one-shall-profit-by-his-knowledge-be-it-in-what-kind-it-will/
 - Lilly, *Christian Astrology* III.142, religija v natalni presoji: https://zodiac.stream/library/lilly/146-of-the-religion-of-the-native/
+
+
+## 8.18 Starši, odnos do staršev in dom
+
+Starodavni viri ločujejo **stanje staršev**, **odnos otroka do staršev**, **medsebojni odnos staršev**, **dediščino** in **dom/bivališče**. Teh tem ne zlivamo v en sam pokazatelj družinskega življenja.
+
+- **Valens:** v *Anthology* II.31 pri presoji očeta in matere uporablja več planetarnih kazalnikov in njihove vladarje, pri čemer se nabor deloma spreminja glede na dnevno/nočno karto; v istem poglavju navede lota staršev. II.33 obravnava konfiguracije, ki jih imenuje ločitev staršev. To je zgodovinski sklop pravil, ne zanesljiv dokaz, da sta se starša osebe dejansko ločila.
+- **Lilly:** v *Christian Astrology* III.122–126 obravnava mater, očeta, očetovo premoženje, medsebojni odnos staršev in naklonjenost staršev do otroka. V III.126 za vprašanje odnosa z otrokom uporablja dnevno karto: Sonce za očeta, Luna za mater; ponoči Saturn za očeta in Luna za mater. To je specifična metoda tega poglavja, ne enotna simbolna tabela za vse avtorje in vprašanja. Lillyjev seznam 4. hišo povezuje z očetom/koreni in domom, vendar se specifični označevalci razlikujejo po vprašanju.
+- **Dorotej:** starše obravnava z več tehnikami, vključno z ločenima lotoma očeta in matere ter stanjem Sonca/Lune, njihovih vladarjev in aspektov; njegove različice so že evidentirane v prejšnjem sklopu o družinskih lotih.
+
+**Metodološka omejitev:** starodavni avtorji so pogosto podajali deterministične napovedi o ločitvi, smrti, statusu ali »legitimnosti« staršev. V enciklopediji jih lahko navedemo kot zgodovinsko pričevanje z jasnim virom, vendar jih ne pretvorimo v sodobno trditev, diagnozo ali avtomatsko osebno napoved. Za Blinkita 13 ostaja treba ločeno določiti dom/korene, odnos do vsakega starša, partnerski odnos staršev in družinsko premoženje; njihove stare sektorske signifikatorje še ne preslikujemo v 13 hiš.
+
+Viri:
+- Valens, *Anthology* II.31, starši in loti: https://zodiac.stream/library/valens/56-31-otherwise-on-parents-from-timaeus/
+- Valens, *Anthology* II.33, zgodovinsko poglavje o ločitvi staršev: https://zodiac.stream/library/valens/58-33-on-separation-of-parents/
+- Lilly, *Christian Astrology* III.126, odnos staršev do otroka: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-126/
+- Dorotej, *Carmen Astrologicum* I.13–15, starševski loti: https://krasiancientastrology.com/wp-content/uploads/2016/11/dorotheus1.pdf#page=8
