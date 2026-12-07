@@ -151,9 +151,11 @@ Lillyjeva/Ptolemajeva tabela se pri vodi razlikuje: Mars vlada vodi tako podnevi
 
 ### 8.4 Recepcija, dispozitorji in vladarji
 
-- Recepcijo določimo po izrecno izbrani tabeli bistvenih dostojanstev in jo ločimo od dispozitorja.
-- Dispozitorske verige oziroma zanke hranimo kot opisno strukturo; ne nadomestijo dostojanstev, sekte ali aspektov.
-- Tradicionalne dispozitorske povezave za 12 znamenj se ne preslikajo samodejno na Ophiuchus. Za 13. sektor so potrebna ločena, označena pravila.
+**Lilly — zgodovinski primerjalni model:** v *Christian Astrology* I.19 opredeli recepcijo kot odnos, v katerem sta planeta v dostojanstvih drug drugega. Navaja domicilno recepcijo kot najmočnejšo, sprejem pa je mogoč tudi po trojnosti, terminu ali obrazu. V praksi je zato treba zapisati, po kateri dostojanstveni plasti je sprejem nastal; »recepcija« sama po sebi ne pomeni vedno enake moči. Lilly poudari, da lahko vzajemna recepcija pomaga pri presoji tudi ob težavnem ali manjkajočem aspektu, vendar to ni avtomatično zagotovilo izida.
+
+**Dispozitor — računsko razmerje:** za vsak planet zabeležimo vladarja znamenja, v katerem je planet postavljen. To je enosmerna povezava od postavljenega planeta do vladarja njegovega znamenja. Dispozitor sam po sebi ni recepcija: za recepcijo preverimo, ali obstaja tudi povratna povezava po dostojanstvu. Pri širšem izračunu lahko posebej prikažemo verige in zanke, vendar jih ne združimo z recepcijo, aspektom ali dostojanstveno oceno.
+
+V zgodovinskem profilu uporabimo vladarje iz izbrane 12-znamenjske tabele. Za Blinkita 13 je treba posebej določiti, kako se vrednoti planet v neenakem ozvezdnem sektorju, kako se obravnava Kiron kot simbolni vladar Ophiuchusa in ali se uvedejo povratne recepcije. Dokler teh pravil ne potrdimo, so dispozitorski izračuni za Ophiuchus **odprti**; ne pripisujemo mu tradicionalnih dignitet.
 
 ## 9. Ophiuchus — stanje pravil
 
