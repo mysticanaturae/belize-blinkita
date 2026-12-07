@@ -685,3 +685,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 Starodavne razlage odsevajo svoje družbene ureditve in pogosto predpostavljajo določene spolne, zakonske ter lastninske vloge. Ohranimo jih kot zgodovinske vire, ne kot nevtralne univerzalne resnice. Smrt, zaprtje, nasilje ali izguba se ne napovedujejo iz karte. Preslikava v trinajst življenjskih področij ostaja odprta.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* III.4, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3A%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
+
+### 8.37 Otroci, užitek, ustvarjalnost in dobrohotno dajanje
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 peto mesto opiše kot mesto otrok, prijateljstva, povezovanja ter dokončanja dobrega dejanja ali dobrotnosti. Lilly v *Christian Astrology* I.7 peto hišo poveže z otroki in nosečnostjo v okviru horarnih vprašanj, pa tudi z užitkom, veseljem in zabavo. Ptolemaj v *Tetrabiblos* III.6 obravnava rojstvo otrok kot ločeno natalno temo in uporablja takratne metode presoje rodnosti; te metode so zgodovinsko pomembne, ne pa medicinsko veljavne.
+
+**Primerjalna razmejitev:** otroci in starševstvo so podrobneje obravnavani v 8.25; ustvarjalnost, užitek in prosti čas v 8.27. Peti modul beleži skupno zgodovinsko vozlišče teh tem in Valensovo dodatno povezavo z dobrotnostjo ter sodelovanjem. Sodobna »ustvarjalnost« je razlagalna kategorija, ki se ne sme pripisati vsakemu viru kot izrecen pomen. Horarna vprašanja o spočetju ali otrocih niso natalne napovedi in jih ne uporabljamo za plodnost, nosečnost ali zdravstveni izid.
+
+Preslikava starega petega mesta v eno od 13 življenjskih področij Blinkita ostaja odprta. Otroci, užitek in ustvarjalno izražanje so lahko povezane teme, vendar niso nujno isti življenjski dogodek ali eno samo področje.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Ptolemy, *Tetrabiblos* III.6, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3A%2A.html .
