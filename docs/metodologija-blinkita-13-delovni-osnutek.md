@@ -410,3 +410,17 @@ Viri:
 - Lilly, *Christian Astrology* III.149, poklicne aforizme: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-149/
 - Lilly, *Christian Astrology* II.84, horarno vprašanje o primernem poklicu: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-84/
 - Lilly, *Christian Astrology* I.7, hišne signifikacije 2. in 10. hiše: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/
+
+
+## 8.16 Poti, tujina in selitve: Valens in Lilly
+
+- **Valens:** *Anthology* II.29 navaja Lot tujih dežel kot lok Saturn → Mars, projiciran od Ascendenta; besedilo ne poda sektnega obrata za ta izračun. II.28–29 obenem poudarita, da posamezna točka sama ni dovolj: konfiguracije z Marsom, Fortuno, Daimonom, vladarji ter časovnim sproženjem ločijo pogosta potovanja od redkih, kratkih ali odloženih. Valens omenja tudi 9. mesto in Lot tujih dežel, vendar komentatorske opombe opozarjajo, da nista nujno povsem enaka pojma.
+- **Lilly:** v natalnem poglavju *Christian Astrology* III.183 razlikuje bližnja potovanja (3. hiša) od daljših/tujih (9. hiša) ter preučuje Luno in Merkur, njihove povezave, znamenja in hiše; nadalje razpravlja o vzroku, uspehu in kontekstu poti. To je rojstna presoja nagnjenosti in okoliščin potovanja, ne horarna karta za vprašanje, ali bo konkretno potovanje uspelo.
+- **Primerjalna ugotovitev:** oba avtorja združujeta več pričevanj in časovno presojo; nobenega posameznega »potovalnega« kazalnika ne obravnavamo kot zagotovilo za selitev, emigracijo ali prihodnji dogodek.
+
+**Odprto za Blinkita 13:** treba bo ločeno določiti (1) natalno nagnjenost k poti, (2) posamezno vprašanje o poti, (3) potovalni čas in (4) dolgotrajno bivanje v tujini. Valensovo točko primerjamo z 12-mestnim zgodovinskim krogom; morebitna uporaba v 13-hišnem krogu je nova hipoteza, ne neposreden prenos stare formule.
+
+Viri:
+- Valens, *Anthology* II.28, potovanja po Hermippu: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=186
+- Valens, *Anthology* II.29, potovanja v tujino: https://zodiac.stream/library/valens/54-29-on-travel-abroad/
+- Lilly, *Christian Astrology* III.183, natalna presoja potovanj: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-183/
