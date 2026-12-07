@@ -520,3 +520,16 @@ Viri: Ptolemaj, *Tetrabiblos* III.11–12, https://penelope.uchicago.edu/Thayer/
 **Blinkita 13 — predlagana razčlenitev:** (1) osebna vera ali verska pripadnost, (2) duhovna ali kontemplativna praksa, (3) filozofsko/skrivnostno raziskovanje in (4) vedeževanje kot veščina oziroma kulturna praksa naj bodo ločene teme. To je uredniški predlog Blinkite, ne starodavna taksonomija. Ne določamo »pravilne« vere, duhovnega statusa ali paranormalne sposobnosti iz rojstne karte. Preslikava v 13 hiš ostaja odprta.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.15, https://zodiac.stream/library/valens/97-15-on-the-third-and-ninth-place-from-the-ascendant/ ; Lilly, *Christian Astrology* III.142, https://zodiac.stream/library/lilly/146-of-the-religion-of-the-native/ ; Ptolemaj, *Tetrabiblos*, 9. hiša, https://www.rybn.org/ANTI/ADMXI/documentation/ADMXI/IV.ALGORITHMS/HADES/ASTROLOGY/TETRABIBLOS/1822_Ptolemy_-_Tetrabiblos.pdf#page=167 .
+
+### 8.24 Partnerstvo in zakon v natalnih tradicijah
+
+**Ptolemaj, *Tetrabiblos* IV.5:** poglavje govori o zakonski zvezi oziroma pravno priznani skupnosti. Ptolemaj uporablja Luno za moško rojstvo in Sonce za žensko, da presoja čas in število zakonskih zvez ter lastnosti zakonca; nato primerja svetila v obeh rojstnih kartah za obstojnost skupnega življenja. Gre za starorimski družbeni okvir, ne sodobno univerzalno teorijo vseh partnerstev.
+
+**Lilly, *Christian Astrology* III.137 in III.181:** prav tako loči metode za »žensko« in »moško« rojstno karto ter presoja možnost, čas, število zvez in opis zakonca. III.181 je prikaz konkretne karte in sklepa iz več kazalnikov, ne splošna formula. Njegove napovedi videza, števila zakonov, družinskega statusa in premoženja zakonca hranimo samo kot zgodovinski primer. Horarna poglavja o sklenitvi zakona ali odnosu odgovarjajo na izrecno vprašanje v trenutku vprašanja in niso zamenljiva z natalno metodo.
+
+**Loti in sorodne točke:** formule za lot partnerstva/zakona ter njihove razlike po virih so zabeležene v predhodnem modulu 8.9. Lot je dodatna izračunana točka; ni sopomenka za 7. hišo, planetarni označevalec ali primerjavo dveh kart.
+
+**Blinkita 13 — predlagana nevtralna struktura:** ločimo (1) željo ali izbiro partnerske zveze, (2) zavezanost in dogovore, (3) vzajemnost, skupno življenje in sodelovanje, (4) dinamiko oziroma kakovost odnosa ter (5) varnost in osebne meje. To je sodobna uredniška zasnova Blinkite, ne sklep, ki ga lahko izpeljemo neposredno iz starih virov. Sistem ne sme predpisovati zakona kot nujnega življenjskega izida, sklepati o številu partnerjev ali potrjevati, da je škodljiv odnos usojen. Preslikava v 13 hiš ostaja odprta.
+
+Viri: Ptolemaj, *Tetrabiblos* IV.5, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; Lilly, *Christian Astrology* III.137, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-137/ ; III.181, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-181/ ; predhodno: 8.9, loti partnerstva in zakona.
+
