@@ -190,6 +190,27 @@ To je algebraična oblika usmerjenega loka, projiciranega od Ascendenta. O dnevn
 Valens povezuje Lot Sreče predvsem s telesom, življenjskimi okoliščinami in dejavnostmi rok, Lot Duha/Daimona pa z dušo, umom in dejanji, povezanimi z namero ter izmenjavo. To so zgodovinski simbolni pomeni, ne empirične obljube.
 
 Za Blinkita 13 lahko točki astronomsko-operativno izračunamo iz enotnih ekliptičnih dolžin, nato pa njuno oznako sektorja določimo z obstoječimi mejami Blinkita. To še ne pomeni, da so potrjene interpretacije lotov v 13 sektorjih ali da se loti preselijo v sistem 13 hiš; ta preslikava in hišna metoda ostajata odprti.
+### 8.6 Loti Erosa in Nujnosti: dve zgodovinski družini formul
+
+Isto ime lota lahko skriva različne formule. Zato vir, planetarne točke, smer loka in dnevno/nočno pravilo postanejo obvezni metapodatki.
+
+Pri Valensovi zgodnejši družini (v strokovni literaturi pogosto označeni kot egipčanska) naj bo F = Lot sreče, D = Lot duha/Daimon, A = Ascendent:
+
+| Lot | Dnevna karta | Nočna karta |
+|---|---|---|
+| Eros pri Valensu | (A + D − F) mod 360° | (A + F − D) mod 360° |
+| Nujnost pri Valensu | (A + F − D) mod 360° | (A + D − F) mod 360° |
+
+Pavel Aleksandrijski v poznejšem hermetičnem sklopu poveže Eros z Venero, Nujnost pa z Merkurjem. Z V = Venera, Me = Merkur:
+
+| Lot | Dnevna karta | Nočna karta |
+|---|---|---|
+| Eros pri Pavlu | (A + V − D) mod 360° | (A + D − V) mod 360° |
+| Nujnost pri Pavlu | (A + F − Me) mod 360° | (A + Me − F) mod 360° |
+
+Različici ohranimo vzporedno, ne povprečimo in ne izbiramo ene kot »prave« brez namena. Valensov Eros je povezan z željo in obliko hrepenenja; pri Pavlu vključuje želje po izbiri, prijateljstvo in naklonjenost. Nujnost je v virih povezana z omejitvami, sovražnostjo oziroma zahtevnimi okoliščinami; natančen poudarek je odvisen od vira in konfiguracije karte.
+
+Za Blinkita 13 gre za izračunljive točke iz izbrane ekliptične dolžine in že določenega Ascendenta. Interpretacija znotraj 13 ozvezdnih sektorjev in odločitev, ali bomo uporabili Valensov, Pavlov ali oba profila, ostajata odprti.
 ## 9. Ophiuchus — stanje pravil
 
 **Dogovorjena simbolna plast Blinkita:** Kiron je simbolni vladar Ophiuchusa. To ni trditev o Lillyjevi ali antični tradicionalni vladavini.
@@ -230,6 +251,8 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Ptolemy, Tetrabiblos I.7, sekta in Merkur: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html
 - Lilly, sprejem in izrazi tradicionalne astrologije: https://zodiac.stream/library/lilly/21-of-severall-termes-aspects-words-of-art-accidents-and-other-materiall/
 - Lilly, *Christian Astrology*, Book I, Chapter XIX, str. 105–110: glavni aspekti, tabela orbov, aplikacija in separacija: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-19/
+- Vettius Valens, *Anthology*, Book IV, chapter 25, Lots of Eros and Necessity: https://zodiac.stream/library/valens/107-25-apportionments-of-the-four-lots/
+- Dorian Gieseler Greenbaum, *The Daimon in Hellenistic Astrology*, Appendices 8.D and 10.B, comparison of Valens and Paulus formulas: https://www.tarothermeneutics.com/tarotliterature/articles/daimon.pdf#page=481
 - Vettius Valens, *Anthologies*, Book II, chapter 3, Lot of Fortune: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=119
 - William Lilly, *Christian Astrology*, Book II, Chapter XXIII, Part of Fortune: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-23/
 - Chris Brennan, *Hellenistic Astrology*, chapter on Lots, source comparison and Fortune/Spirit formulas: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
