@@ -695,3 +695,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 Preslikava starega petega mesta v eno od 13 življenjskih področij Blinkita ostaja odprta. Otroci, užitek in ustvarjalno izražanje so lahko povezane teme, vendar niso nujno isti življenjski dogodek ali eno samo področje.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Ptolemy, *Tetrabiblos* III.6, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3A%2A.html .
+
+### 8.38 Služba, vsakodnevna opravila in bolezen v šestem mestu
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 šesto mesto poveže s služabniki, poškodbami, sovražnostjo, trpljenjem in boleznijo; ohranjen odlomek ima v tem seznamu vrzel, zato ga ne dopolnjujemo ugibanjem. Lilly v *Christian Astrology* I.7 združuje služabnike, dninarje in druge delavce, živali za gospodarstvo ter bolezen in njene takratne razlage. Ptolemaj v *Tetrabiblos* III.12 razpravlja o telesnih boleznih in poškodbah kot natalni temi, vendar ne istovetni hišnemu seznamu šeste hiše.
+
+**Delovna sinteza Blinkita:** vsakodnevne naloge, služenje in podporno delo; praktična vzdrževalna opravila; obremenitev in skrb za dobrobit kot sodobna ne-diagnostična tema. Zgodovinska raba besede »služabnik« odraža razmerja gospodarja, delavca in lastništva iz svojega časa ter se ne prenese kot moralna kategorija na sodobnega uporabnika. Splošni delovni pogoji so v 8.31, zgodovinska telesna konstitucija in bolezen v 8.22; ta zapis kaže, da so se teme v nekaterih virih znašle skupaj, ne da so identične.
+
+Zgodovinske astrološke metode ne uporabljamo za diagnozo, določanje vzroka ali trajanja bolezni, izbiro zdravljenja ali napoved zdravstvenega izida. Bolezen in delo nista ena sama življenjska tema, njuna preslikava v Blinkitinih 13 hiš pa ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Ptolemy, *Tetrabiblos* III.12, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3C%2A.html .
