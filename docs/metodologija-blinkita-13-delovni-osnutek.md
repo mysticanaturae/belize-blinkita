@@ -769,3 +769,37 @@ Ptolemaj dvanajsto mesto imenuje hiša Zlega dajmona, vendar ga v *Tetrabiblos* 
 Stare omembe suženjstva, služenja, izgnanstva, živine in ovaduhov dokumentirajo družbeni svet virov. Ne prenašamo jih v Blinkitino razlago kot vrednostno sodbo o človeku. Morebitna sodobna povezava z institucionalnimi ovirami, osamitvijo ali nevidnim delom je nova interpretativna razširitev in mora biti tako označena. Dvanajsto mesto ne pomeni samodejno nezavednega, duhovnosti ali »skritega jaza«; za te novejše pomenske plasti bi potrebovali ločene vire. Preslikava v trinajst življenjskih področij Blinkite ostaja odprta.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* III.10 and IV.7, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3B%2A.html and https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; Lilly, *Christian Astrology* I.7 and II.89, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ and https://zodiac.stream/library/lilly/92-of-secret-enemies-not-named/ .
+
+### 8.45 Prvi prečni zemljevid: 12 zgodovinskih mest in 13 življenjskih področij Blinkite
+
+Ta modul primerja zgodovinske hišne teme z obstoječim delovnim katalogom 13 življenjskih področij v aplikaciji. Zaporedje 1–12 ohranja prepoznavne teme iz hišnih katalogov, vendar noben vir ne pripisuje vsake spodnje sodobne oznake isti hiši ali z enako težo. Trinajsto področje je izrecna novost Blinkite, ne »izgubljena starodavna hiša«. Zodiakalno ozvezdje in življenjsko področje ostaneta dva ločena sloja.
+
+| Št. področja | Delovna tema Blinkite | Zgodovinsko sidro in uredniška meja |
+|---:|---|---|
+| 1 | Jaz, telo in osebna smer | Ascendent: življenje, telo, dih in oseba, ki sprašuje ali je rojena. Telesne diagnoze in usoda niso del sodobnega opisa. |
+| 2 | Lastna sredstva in preživljanje | Premoženje, denar, prihodki, dobiček in izguba. Ločiti od skupnega premoženja, dediščine in državne blagajne. |
+| 3 | Bližnje okolje in izmenjava | Sorojenci, sorodniki, sosedje, sporočila in krajša potovanja. Učenje tu pomeni vsakodnevno izmenjavo; višje učenje in dolge poti sodijo v 9. področje. |
+| 4 | Dom, korenine in zasebno okolje | Dom, zemljišče, bivališče, starši in izvor; v nekaterih virih tudi konec ali izid zadeve. Nepremičnina ni isto kot osebna premična sredstva. |
+| 5 | Otroci, ustvarjalnost in veselje | Otroci in nosečnost ter užitek, igre, zabave in ustvarjalni izraz. Ustvarjalni projekti so sodobna razširitev; Valensova vključitev otrok tudi v 11. mesto se beleži kot virsko prekrivanje. |
+| 6 | Vsakodnevno delo, služenje in dobrobit | Dnevni delavci, opravila, služenje, živali in bolezen oziroma poškodbe v starih virih. Karta ne diagnosticira bolezni ali zdravljenja. |
+| 7 | Partnerstva, dogovori in odprti spori | Zakon ali odnos ena na ena, pogodbe, tožbe in javno prepoznani nasprotniki. Odnos in spor sta ločeni vprašanji, ne ena lastnost osebe. |
+| 8 | Skupna sredstva, zapuščine in vezi zaupanja | Zapuščine, oporoke, premoženje pokojnih in druga sredstva, vezana na drugo osebo. Intimnost, ranljivost in »preobrazba vezi« so sodobne razširitve, ne enotno potrjen starodavni hišni seznam. Smrtne tehnike ostanejo zgolj zgodovinski zapis in se ne uporabljajo za napovedi. |
+| 9 | Dolge poti, učenje in svetovni nazor | Potovanja v tujino, višje oziroma poglobljeno učenje, knjige, religija, sanje in tuje dežele se pojavljajo v različnih kombinacijah. Vedeževanje in astrologija sta zgodovinsko navedeni dejavnosti, ne dokaz njune znanstvene veljavnosti. |
+| 10 | Poklic, delovanje in javna vloga | Poklic, dejavno delo, urad, ugled, čast in javni položaj. Dnevna opravila ostanejo v 6. področju; vrednost človeka ni odvisna od dosežkov ali statusa. |
+| 11 | Prijatelji, podpora in upanja | Prijateljstvo, zaupanje, zavezniki, upanje ter darovi oziroma pomoč. Organizirane skupine in spletne skupnosti so sodobna razširitev; »prihodnost« ni napoved zagotovljenega izida. |
+| 12 | Omejitve, osamitev in prikrito breme | Zgodovinski katalogi omenjajo izgnanstvo, zapor, stisko, ovire in zasebne sovražnike. »Umik, počitek in dokončanje« iz trenutnega opisa aplikacije niso jasno potrjeni kot skupno jedro teh virov; treba jih je označiti kot novo interpretacijo ali pretehtati naslov. Ne sklepamo, da uporabnik ima sovražnike, in ne napovedujemo zapora, bolezni ali smrti. |
+| 13 | Okrevanje, povezovanje in obnova po prelomnici | Nova simbolna plast Blinkite, brez zgodovinskega ekvivalenta 13. hiše. Ophiuchus je v klasični ikonografiji povezan z Asclepijem, zdravilcem s kačo; ta mitološka vez lahko utemelji simbol okrevanja in ponovne povezanosti. Ne utemeljuje medicinske obljube, diagnoze ali napovedi zdravljenja. |
+
+#### Pravila za razreševanje prekrivanj
+
+- Sorojenci, sosedje, novice in kratke poti ostanejo v 3.; izbrani prijatelji, podpora, zavezniki in upi v 11.
+- Otroci so primarno tema 5.; če jih Valens navede tudi pri 11., to ostane izrecna posebnost njegovega kataloga, ne podvojena avtomatska razlaga.
+- Kratke oziroma bližnje poti sodijo v 3.; dolge poti, tujina in poglobljeno učenje v 9.
+- Vsakodnevno delo in služenje sodita v 6.; poklicna usmeritev, javno delovanje in položaj v 10. Zgodovinsko prisilno delo pri 12. ni isto kot sodobna zaposlitev.
+- Osebni denar in premično premoženje sodita v 2.; skupni viri, dolgovi in zapuščine v 8. Lillyjeve kraljeve blagajne in vojaške zaloge pri 11. so politični kontekst, ne osebni proračun vsakega človeka.
+- Odprti spor ali nasprotna stranka sodita v 7.; »zasebni sovražnik« je staro horarno vprašanje pri 12., ne sklep iz natalne karte o dejanskem človeku.
+- Bolezen se pojavi v več zgodovinskih mestih, zlasti 6., 8. in 12.; to prekrivanje ne postane večkratna zdravstvena napoved. Smrtne teme v 8. in 12. ostanejo brez napovedne rabe.
+
+Ta zemljevid je **delovna uredniška sinteza**, ne dokaz, da je vsaka sodobna oznaka starodavna ali da jo je mogoče astronomsko potrditi. Pred spremembo uporabniških besedil je treba odločiti, ali se v 12. področju ohranijo umik in dokončanje kot jasno označeni novosti ter ali je 13. področje poimenovano kot simbolna obnova, ki izhaja iz mita Ophiuchus–Asclepius. Računska pravila za hiše ostajajo tista iz razdelka C: 13 neenakih ozvezdnih hiš, natalno zaporedje se začne v ascendentalnem ozvezdju, stalni izvorni vrstni red od Strelca pa ostane prikazan ločeno.
+
+Viri za primerjavo: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Ptolemy, *Tetrabiblos* III.10 and IV.6–7, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3B%2A.html and https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; NASA Chandra X-ray Observatory, “Constellation Ophiuchus”, https://chandra.si.edu/photo/constellations/ophiuchus.html .
