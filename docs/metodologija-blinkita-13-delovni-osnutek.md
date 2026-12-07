@@ -601,3 +601,19 @@ Viri: Lilly, *Christian Astrology* III.143, https://theemeraldtablet.com/books/l
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.2, https://zodiac.stream/library/valens/151-2-on-the-twelve-turning-for-the-topic-of-action-and-inaction/ ; Lilly, *Christian Astrology* I.7, https://zodiac.stream/library/lilly/8-of-the-twelve-houses-their-nature-and-signification/ ; natalni starši III.122–126: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-126/ ; horarna vprašanja o hiši/zemlji, Book II, https://tianmu.org/good-work-library/aquarian/occult-revival-and-neo-hermeticism/an-introduction-to-astrology-william-lilly .
 
+
+
+### 8.30 Ugled, družbeni položaj in javno priznanje
+
+**Valens — 10. mesto:** *Anthology* IV.12 ga poveže z dejanjem/delovanjem, ugledom in napredovanjem. V II.2 poudari, da se tematska hiša pri »dvanajstem obratu« spremeni glede na osebo, o kateri se sprašuje; ugled zato ni en sam univerzalen izid ali planetarna oznaka.
+
+**Ptolemaj — čast kot zunanja okoliščina:** *Tetrabiblos* IV.1–3 loči materialno bogastvo od časti oziroma ranga; presojo časti poveže s svetili in planeti, ki ju spremljajo. Ptolemaj govori o javnem statusu v tedanji hierarhični družbi, ne o sodobnem notranjem občutku lastne vrednosti.
+
+**Lilly — tri natalna vprašanja:** *Christian Astrology* III.144 obravnava, ali je javno priznanje oziroma položaj sploh verjeten; III.146 sprašuje, kakšne vrste je napredovanje in iz katerih okoliščin ali dejavnosti izhaja; III.147 posebej obravnava, ali se čast/položaj ohrani. Lilly izrecno opozori, da en sam aforizem ne zadošča in da se možen ugled presoja v mejah družbenega položaja in priložnosti domačina. Ta opozorila so zgodovinsko uporabna kot metodološka previdnost, ne kot današnja družbena teorija.
+
+**Ločitev od kariere:** predhodni karierni modul 8.15 obravnava dejavnost, delo in poklicne označevalce; tukaj gre za javno prepoznavnost, priznanje, odgovornost ali vpliv, ki se lahko pojavijo skozi poklic, skrb, skupnost, umetnost ali druge vloge. Poklicni uspeh ni samodejno enak slavi ali statusu.
+
+**Blinkita 13 — predlog:** razločimo (1) javno vidnost/prepoznavnost, (2) priznanje in ugled, (3) odgovornost/avtoriteto ter (4) trajnost javne vloge. To je sodobna interpretativna struktura. Ne vrednotimo človekove vrednosti po statusu, bogastvu ali slavi; preslikava v 13 hiš ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.2, https://zodiac.stream/library/valens/151-2-on-the-twelve-turning-for-the-topic-of-action-and-inaction/ ; Ptolemaj, *Tetrabiblos* IV.1–3, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4A%2A.html ; Lilly, *Christian Astrology* III.144, https://zodiac.stream/library/lilly/148-whether-the-native-shall-have-dignity-or-preferments-or-none-at-all/ ; III.146, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-146/ ; III.147, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-147/ .
+
