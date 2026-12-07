@@ -224,6 +224,25 @@ Ti trije loti so povezani s planeti Mars, Jupiter in Saturn. V viru in opisu ved
 Pavel povezuje Pogum z drznostjo, močjo in tudi škodljivimi dejanji; Zmago z vero/upom, tekmovanjem, povezovanjem in uspehom; Nemezo s skritim, razkritjem, izgnanstvom, izgubo, žalovanjem in kakovostjo smrti. To so zgodovinski pomeni, ki se presojajo skupaj z vladarjem in stanjem lota, ne kot samostojne napovedi.
 
 Pri programu morata biti formula in izvor izpisana ob vsakem lotu. Teh treh formul ne pripisujemo Valensu; njihov prenos v Blinkita 13 in interpretacija po 13 sektorjih ostajata ločena odprta odločitev.
+### 8.8 Družinski loti: starši, sorojenci in otroci
+
+Naj bo A = Ascendent, Su = Sonce, Lu = Luna, Ma = Mars, Me = Merkur, Ve = Venera, Ju = Jupiter, Sa = Saturn. Formula A + cilj − izhodišče se računa modulo 360° iz usklajenih ekliptičnih dolžin.
+
+| Lot in vir | Dnevna karta | Nočna karta |
+|---|---|---|
+| Oče — Dorotej/Pavel | od Sonca do Saturna: A + Sa − Su | od Saturna do Sonca: A + Su − Sa |
+| Mati — Dorotej/Pavel/Firmik | od Venere do Lune: A + Lu − Ve | od Lune do Venere: A + Ve − Lu |
+| Sorojenci — Valens/Firmik | od Saturna do Jupitra: A + Ju − Sa | od Jupitra do Saturna: A + Sa − Ju |
+| Sorojenci — Dorotej/Pavel | od Saturna do Jupitra: A + Ju − Sa | ista smer, brez nočnega obrata |
+| Otroci — Dorotej/Pavel | od Jupitra do Saturna: A + Sa − Ju | ista smer, brez nočnega obrata |
+| Sinovi — Valens | od Jupitra do Merkurja: A + Me − Ju | ista smer, brez nočnega obrata |
+| Hčere — Valens | od Jupitra do Venere: A + Ve − Ju | ista smer, brez nočnega obrata |
+
+**Posebna različica za očeta:** Dorotej/Pavel svetujeta, da se ob Saturnu pod Sončevimi žarki namesto običajnega intervala vzame razdalja od Marsa do Jupitra, projicirana od Ascendenta; po povzetku vira ta zamenjava ne obrne smeri ponoči. To pravilo shranimo kot pogojno vejo, ne kot privzeto formulo.
+
+Zgodovinski prepisi in prevodi niso vedno enotni glede nočnih obratov; pregled virov izrecno označi več mest, kjer angleški prevod Doroteja očitno napačno nakazuje obrat. Pred implementacijo je zato treba navesti izdajo/prevod. Valensove ločene oznake za »sinove« in »hčere« ostanejo zgodovinski zapis, ne pravilo Blinkita za določanje spola, števila ali izida nosečnosti. Noben lot se ne razlaga samostojno ali kot gotova napoved.
+
+Te formule trenutno ostajajo 12-znamenjske zgodovinske metode. V Blinkita 13 lahko izračunamo točke iz usklajenih astronomskih dolžin in Ascendenta, vendar interpretacija po 13 sektorjih ter dodatna pravila za Ophiuchus ostajajo odprta.
 ## 9. Ophiuchus — stanje pravil
 
 **Dogovorjena simbolna plast Blinkita:** Kiron je simbolni vladar Ophiuchusa. To ni trditev o Lillyjevi ali antični tradicionalni vladavini.
@@ -267,6 +286,7 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Vettius Valens, *Anthology*, Book IV, chapter 25, Lots of Eros and Necessity: https://zodiac.stream/library/valens/107-25-apportionments-of-the-four-lots/
 - Dorian Gieseler Greenbaum, *The Daimon in Hellenistic Astrology*, Appendices 8.D and 10.B, comparison of Valens and Paulus formulas: https://www.tarothermeneutics.com/tarotliterature/articles/daimon.pdf#page=481
 - Chris Brennan, *Hellenistic Astrology*, chapter 16, Paulus’ seven Hermetic Lot formulas and descriptions: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
+- Chris Brennan, *Hellenistic Astrology*, chapter 16, family Lots and source variants in Dorotheus, Valens, Paulus and Firmicus: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
 - Vettius Valens, *Anthologies*, Book II, chapter 3, Lot of Fortune: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=119
 - William Lilly, *Christian Astrology*, Book II, Chapter XXIII, Part of Fortune: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-23/
 - Chris Brennan, *Hellenistic Astrology*, chapter on Lots, source comparison and Fortune/Spirit formulas: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
