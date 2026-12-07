@@ -533,3 +533,17 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 
 Viri: Ptolemaj, *Tetrabiblos* IV.5, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; Lilly, *Christian Astrology* III.137, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-137/ ; III.181, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-181/ ; predhodno: 8.9, loti partnerstva in zakona.
 
+
+
+### 8.25 Otroci in starševstvo v natalnih virih
+
+**Ptolemaj, *Tetrabiblos* IV.6:** presoja otroke iz planetov na oziroma v aspektu z MC in njegovim sledečim mestom, po potrebi tudi iz nasprotnih mest; med pokazatelje vključi Luno, Jupitra, Venero ter druge planete. Poglavje obravnava možnost, število, spol in usodo otrok po takratnih bioloških ter družbenih predpostavkah. Te napovedi so zgodovinski artefakt, ne zanesljiv podatek o plodnosti ali prihodnosti otroka.
+
+**Lilly, *Christian Astrology* III.138 in III.182:** III.138 se posveča številu otrok, pri čemer uporablja predvsem 5. in 11. hišo, njuna znamenja in planete; III.182 je dodatna študija primera. Tudi Lilly združuje več pričevanj, a sklepa v predmodernem okviru plodnosti, spola in preživetja. Njegov horarni Book II, poglavja o otrocih, odgovarja na konkretno vprašanje in ni natalni opis starševstva.
+
+**Lot otrok:** Dorotejeva in Pavlova formula je že dokumentirana v modulu 8.8. Izračun lota ni isto kot presoja 5./11. hiše, osebna želja po otrocih ali medicinska ocena plodnosti.
+
+**Blinkita 13 — predlagana ločitev:** (1) izkušnja in izbira starševstva, (2) odnos in skrb za otroke, (3) ustvarjalno mentorstvo oziroma skrb za mlajše, (4) reproduktivno zdravje kot izključno nemedicinska tema aplikacije — brez ocenjevanja plodnosti, števila nosečnosti, spola, preživetja ali izida. Prve tri so sodobni interpretativni predlogi; četrta je meja proizvoda. Sistem mora dopuščati, da oseba nima otrok ali jih ne želi, in ne sme predpostavljati biološkega ali zakonskega modela družine. Preslikava teh tem v 13 hiš ostaja odprta.
+
+Viri: Ptolemaj, *Tetrabiblos* IV.6, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; Lilly, *Christian Astrology* III.138, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-138/ ; III.182, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-182/ ; Valensov pregled porazdelitve tem za otroke, https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=444 ; Lot otrok: glej 8.8.
+
