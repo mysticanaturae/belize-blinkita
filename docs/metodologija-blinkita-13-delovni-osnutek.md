@@ -243,6 +243,23 @@ Naj bo A = Ascendent, Su = Sonce, Lu = Luna, Ma = Mars, Me = Merkur, Ve = Venera
 Zgodovinski prepisi in prevodi niso vedno enotni glede nočnih obratov; pregled virov izrecno označi več mest, kjer angleški prevod Doroteja očitno napačno nakazuje obrat. Pred implementacijo je zato treba navesti izdajo/prevod. Valensove ločene oznake za »sinove« in »hčere« ostanejo zgodovinski zapis, ne pravilo Blinkita za določanje spola, števila ali izida nosečnosti. Noben lot se ne razlaga samostojno ali kot gotova napoved.
 
 Te formule trenutno ostajajo 12-znamenjske zgodovinske metode. V Blinkita 13 lahko izračunamo točke iz usklajenih astronomskih dolžin in Ascendenta, vendar interpretacija po 13 sektorjih ter dodatna pravila za Ophiuchus ostajajo odprta.
+### 8.9 Loti partnerstva in zakona: formule po viru
+
+Viri ne podajajo enega univerzalnega »Lota zakona«. Včasih govorijo o lotu zakona, drugič o lotu poroke ali o več alternativnih poročnih lotih. Naj bo A = Ascendent, Sa = Saturn, Ve = Venera, Ju = Jupiter, Su = Sonce, Lu = Luna, Ma = Mars.
+
+| Vir in različica | Dnevna karta | Nočna karta |
+|---|---|---|
+| Dorotej/Pavel, zgodovinska formula za moško rojstvo | Saturn → Venera: A + Ve − Sa | ista smer |
+| Dorotej/Pavel, zgodovinska formula za žensko rojstvo | Venera → Saturn: A + Sa − Ve | ista smer |
+| Valens II.37, splošni lot zakona | Jupiter → Venera: A + Ve − Ju | Venera → Jupiter: A + Ju − Ve |
+| Valens II.38, alternativni spolno razdeljeni lot za moško rojstvo | Sonce → Venera: A + Ve − Su | ista smer |
+| Valens II.38, alternativni spolno razdeljeni lot za žensko rojstvo | Luna → Mars: A + Ma − Lu | ista smer |
+
+To so zgodovinske spolno razdeljene klasifikacije avtorjev, ne Blinkitino pravilo za sodobne spolne identitete, usmerjenost ali obliko partnerstva. Pri prikazu je treba ohraniti izvirno oznako vira in omogočiti uporabniku, da izbere primerjalni profil; ne smemo samodejno določiti formule po današnjem spolu ali partnerski vlogi.
+
+**Negotovost in dodatne variante:** Firmik ima nočni obrat v svoji različici, za ženske pa ločeno obravnavo moža z Marsom in Venero; natančen nočni obrat je v sodobnih povzetkih označen kot negotov. Dorotej II.5–6 ohranja še lote poroke/užitka z drugimi izhodišči. Te formule ne združujemo z zgornjimi brez natančne izdaje in prevoda.
+
+Izračun lota ne potrjuje, da se bo nekdo poročil, ločil ali našel partnerja. Zgodovinska interpretacija je odvisna tudi od vladarja, njegovega stanja in drugih pričevanj karte. Za Blinkita 13 ostajata preslikava in interpretacija odprti; formule se lahko v primerjalnem sloju izračunajo kot ekliptične točke.
 ## 9. Ophiuchus — stanje pravil
 
 **Dogovorjena simbolna plast Blinkita:** Kiron je simbolni vladar Ophiuchusa. To ni trditev o Lillyjevi ali antični tradicionalni vladavini.
@@ -287,6 +304,8 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Dorian Gieseler Greenbaum, *The Daimon in Hellenistic Astrology*, Appendices 8.D and 10.B, comparison of Valens and Paulus formulas: https://www.tarothermeneutics.com/tarotliterature/articles/daimon.pdf#page=481
 - Chris Brennan, *Hellenistic Astrology*, chapter 16, Paulus’ seven Hermetic Lot formulas and descriptions: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
 - Chris Brennan, *Hellenistic Astrology*, chapter 16, family Lots and source variants in Dorotheus, Valens, Paulus and Firmicus: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
+- Dorotheus, *Carmen Astrologicum*, Book II.2–3, Lot of Wedding/Marriage: https://zodiac.stream/library/carmen/32-2-knowledge-of-the-lot-of-the-wedding/
+- Vettius Valens, *Anthology*, Book II.37–38, Marriage Lots: https://zodiac.stream/library/valens/62-37-on-marriage-and-union-and-enjoyment-all-kinds-of-theories-and-all/
 - Vettius Valens, *Anthologies*, Book II, chapter 3, Lot of Fortune: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=119
 - William Lilly, *Christian Astrology*, Book II, Chapter XXIII, Part of Fortune: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-23/
 - Chris Brennan, *Hellenistic Astrology*, chapter on Lots, source comparison and Fortune/Spirit formulas: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
