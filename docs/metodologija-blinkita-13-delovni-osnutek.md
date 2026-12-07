@@ -655,3 +655,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 Telesne navedbe so zgodovinska pričevanja, ne zdravstvena diagnoza, napoved zdravja ali nadomestilo za strokovno obravnavo. Zdravstvene tradicije ostanejo v ločenem modulu 8.22. Osebni pomen področja je treba še preveriti v primerjalnih profilih; preslikava v dokončni sistem 13 hiš ostaja odprta.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* III.1–3, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3A%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
+
+### 8.34 Lastna sredstva, preživljanje in pridobivanje
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 drugo mesto označi kot preživljanje oziroma način življenja, dajanje in prejemanje, izmenjavo ter korist od pokojnih in oporoko. Različni pomeni se prekrivajo, vendar niso vsi sopomenke za dohodek. V helenističnem kontekstu druga hiša ni kotna; Valensovo prvo mesto je Ascendent, drugo pa naslednje mesto od njega. Lilly v *Christian Astrology* I.7 drugo hišo uporablja za premoženje oziroma stanje spraševalca, bogastvo ali revščino, premičnine, posojen denar, dobiček in izgubo. Ptolemaj *Tetrabiblos* IV.2 materialno pridobivanje presoja predvsem prek Lota Fortune, njegovega vladarja ter planetarnih pričevanj; zato ga ne smemo skrčiti na Lillyjevo hišno vprašanje.
+
+**Delovna razmejitev Blinkita:** to področje zajema osebne vire za preživljanje, lastna sredstva, pridobivanje in razpolaganje z lastnino. Plačano delo in delovni pogoji so v modulu 8.31; dolgovi, skupna sredstva, dediščina in izguba v 8.32. Valensova oporoka oziroma korist od pokojnih sta zgodovinska pomena, ki ju ne enačimo avtomatično z vso dediščino. Loti premoženja in drugi izračunani loti ostanejo ločeni od hišnega področja ter ohranijo svoje vire in formule.
+
+To je primerjalni opis zgodovinskih sistemov, ne finančno svetovanje ali obljuba bogastva. Pomen drugega življenjskega področja v Blinkitinih 13 hišah in njegova neenakomerna geometrija sta še odprta; ne določamo ga z vnaprejšnjo preslikavo stare druge hiše.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* IV.2, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4a%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
