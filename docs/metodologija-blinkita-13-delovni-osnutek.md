@@ -356,3 +356,20 @@ Za zgodovinsko zvest prikaz ohranimo Valensovo terminologijo in pri izrazih »pr
 **Odprto za Blinkita 13:** aritmetična formula z ekliptično dolžino je jasna kot tradicionalni izračun, vendar še ne določa, ali naj bo novi sistemski Lot dolga projiciran po tropskem loku, po ekliptični stopinjski meri, ali kako naj se nato razvrsti glede na 13 hiš. Te odločitve ostajajo ločene od izvornega Valensovega pravila.
 
 Vir: Vettius Valens, *Anthology* II.23: https://zodiac.stream/library/valens/48-23-on-the-lot-of-debt/ (primarna prevoda Riley in Zodiac Stream).
+
+
+## 8.13 Valensova Lota tatvine in prevare
+
+Valens *Anthology* II.24–25 navaja še dva lota, ki ju II.23 omenja v povezavi z dolgom, pridobivanjem, Fortuno, Daimonom in Lotom Delovanja (*Accomplishment*):
+
+- **Lot tatvine (II.24):** podnevi lok Merkur → Mars, projiciran od Saturna; ponoči Mars → Merkur, prav tako projiciran od Saturna.
+- **Lot prevare (II.25):** podnevi lok Sonce → Mars, projiciran od Ascendenta; ponoči obratni lok Mars → Sonce, projiciran od Ascendenta.
+
+Pri obeh je obrat glede na dnevno/nočno karto izrecno naveden, za razliko od Lota dolga v II.23. Valens razlago povezuje s tem, ali so vladarji in loti Fortune, Daimona in Delovanja konfigurirani z omenjenimi točkami; ugodne konfiguracije z benefiki lahko spremenijo presojo. Zgodovinski izraz »tatvina« ali »prevara« zato ni sodobna psihološka oznaka, diagnoza ali dokaz dejanskega vedenja. Gre za del avtorjevega starodavnega moralnega in materialnega besednjaka.
+
+**Odprto za Blinkita 13:** ohranimo formule kot zgodovinsko primerjalno plast. Pred kakršnokoli lastno uporabo je treba posebej določiti preslikavo planetarnih lokov na ekliptično dolžino, projekcijsko izhodišče in odnos do 13 hiš; interpretativnih etiket ne prenašamo v uporabniški profil brez jasnega soglasja in nove utemeljitve.
+
+Viri:
+- Vettius Valens, *Anthology* II.24, Lot tatvine: https://zodiac.stream/library/valens/49-24-lot-of-theft/
+- Vettius Valens, *Anthology* II.25, Lot prevare: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=177
+- Vettius Valens, *Anthology* II.23, Lot dolga in kontekst drugih lotov: https://zodiac.stream/library/valens/48-23-on-the-lot-of-debt/
