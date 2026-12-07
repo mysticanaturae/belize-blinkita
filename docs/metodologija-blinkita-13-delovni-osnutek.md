@@ -211,6 +211,19 @@ Pavel Aleksandrijski v poznejšem hermetičnem sklopu poveže Eros z Venero, Nuj
 Različici ohranimo vzporedno, ne povprečimo in ne izbiramo ene kot »prave« brez namena. Valensov Eros je povezan z željo in obliko hrepenenja; pri Pavlu vključuje želje po izbiri, prijateljstvo in naklonjenost. Nujnost je v virih povezana z omejitvami, sovražnostjo oziroma zahtevnimi okoliščinami; natančen poudarek je odvisen od vira in konfiguracije karte.
 
 Za Blinkita 13 gre za izračunljive točke iz izbrane ekliptične dolžine in že določenega Ascendenta. Interpretacija znotraj 13 ozvezdnih sektorjev in odločitev, ali bomo uporabili Valensov, Pavlov ali oba profila, ostajata odprti.
+### 8.7 Pogum, Zmaga in Nemeza v Pavlovem hermetičnem sklopu
+
+Ti trije loti so povezani s planeti Mars, Jupiter in Saturn. V viru in opisu vedno označimo, da gre za Pavlov hermetični sedmerni sklop; raziskovalni pregled navaja, da jih v ohranjenih virih pred Pavlom ne srečamo kot del tega sklopa. A = Ascendent, F = Lot sreče, D = Lot duha/Daimon:
+
+| Lot po Pavlu | Dnevna karta | Nočna karta |
+|---|---|---|
+| Pogum (Mars) | (A + F − Mars) mod 360° | (A + Mars − F) mod 360° |
+| Zmaga (Jupiter) | (A + Jupiter − D) mod 360° | (A + D − Jupiter) mod 360° |
+| Nemeza (Saturn) | (A + F − Saturn) mod 360° | (A + Saturn − F) mod 360° |
+
+Pavel povezuje Pogum z drznostjo, močjo in tudi škodljivimi dejanji; Zmago z vero/upom, tekmovanjem, povezovanjem in uspehom; Nemezo s skritim, razkritjem, izgnanstvom, izgubo, žalovanjem in kakovostjo smrti. To so zgodovinski pomeni, ki se presojajo skupaj z vladarjem in stanjem lota, ne kot samostojne napovedi.
+
+Pri programu morata biti formula in izvor izpisana ob vsakem lotu. Teh treh formul ne pripisujemo Valensu; njihov prenos v Blinkita 13 in interpretacija po 13 sektorjih ostajata ločena odprta odločitev.
 ## 9. Ophiuchus — stanje pravil
 
 **Dogovorjena simbolna plast Blinkita:** Kiron je simbolni vladar Ophiuchusa. To ni trditev o Lillyjevi ali antični tradicionalni vladavini.
@@ -253,6 +266,7 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Lilly, *Christian Astrology*, Book I, Chapter XIX, str. 105–110: glavni aspekti, tabela orbov, aplikacija in separacija: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-19/
 - Vettius Valens, *Anthology*, Book IV, chapter 25, Lots of Eros and Necessity: https://zodiac.stream/library/valens/107-25-apportionments-of-the-four-lots/
 - Dorian Gieseler Greenbaum, *The Daimon in Hellenistic Astrology*, Appendices 8.D and 10.B, comparison of Valens and Paulus formulas: https://www.tarothermeneutics.com/tarotliterature/articles/daimon.pdf#page=481
+- Chris Brennan, *Hellenistic Astrology*, chapter 16, Paulus’ seven Hermetic Lot formulas and descriptions: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
 - Vettius Valens, *Anthologies*, Book II, chapter 3, Lot of Fortune: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=119
 - William Lilly, *Christian Astrology*, Book II, Chapter XXIII, Part of Fortune: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-23/
 - Chris Brennan, *Hellenistic Astrology*, chapter on Lots, source comparison and Fortune/Spirit formulas: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
