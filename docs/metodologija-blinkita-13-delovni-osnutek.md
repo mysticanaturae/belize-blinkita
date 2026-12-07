@@ -143,11 +143,20 @@ Lillyjeva/Ptolemajeva tabela se pri vodi razlikuje: Mars vlada vodi tako podnevi
 - Aplikacija pomeni, da se planeti po dejanskem smernem gibanju približujejo natančnemu aspektu; separacija se začne po njegovi perfekciji in se nadaljuje, dokler telesi nista izven območja skupnega orba. Lilly opisuje tudi izjeme pri retrogradnosti in razlikuje vrste aplikacije, zato samo trenutna kotna razdalja ne zadošča. Izračun zahteva položaj in hitrost obeh teles skozi čas.
 - Aspekti se v primerjalnem delu najprej računajo v jasno izbranem 12-tropskem okviru. Pravilo za aspekte v Blinkita 13 ostaja odprto; geometrija, znamenjska konfiguracija in interpretacija se hranijo ločeno.
 
-### 8.3 Antiscia in vzporednice deklinacije
+### 8.3 Antiscije, protiantiscije in vzporednice deklinacije
 
-- Lillyjeva antiscija je zrcaljenje glede na solsticijski osi; v tropski dolžini delovni zapis je (180° − λ) mod 360°. Protiantiscia je antiscija, pomaknjena za 180°.
-- Antiscije ohranimo kot ločeno tradicionalno tehniko. Njihovo preslikavo na Blinkita 13 še določimo.
-- Deklinacijska vzporednica je bližina deklinacij; ne pripišemo ji univerzalnega orbisa, če ga izbrani vir ne določa.
+**Lilly — zgodovinski primerjalni model:** antiscialna znamenja so po Lillyju enako oddaljena od začetnih točk tropskih Rakа in Kozoroga, vezanih na solsticijsko os. Njegov primer: 10° Bika se zrcali v 20° Leva. Natančno stopinjo izračuna z odštevanjem položaja znotraj znamenja od 30°.
+
+**Računska oblika za tropsko ekliptično dolžino λ:**
+
+- antiscija: (180° − λ) mod 360°;
+- protiantiscija: antiscialna točka + 180° (mod 360°), enakovredno (360° − λ) mod 360°.
+
+Antiscijo hranimo kot ločeno točko, ne kot fizični položaj telesa. Lilly obravnava stik z antiscialno točko kot pričevanje oziroma aspektualno povezavo; pri numeričnem izračunu aplikacija mora zabeležiti, ali uporablja samo natančno stopinjo ali tudi izbran orbis. Ne predpostavimo univerzalnega orbisa brez vira.
+
+Ker sta osi definicije sezonski in pripadata tropskemu zodiaku, teh formul ne preslikamo samodejno na neenake ozvezdne sektorje Blinkita 13. Za Blinkita bi morali najprej izrecno določiti novo referenčno os in dokazati, kaj naj bi pomenila; do takrat antiscije ostanejo v zgodovinskem primerjalnem sloju.
+
+**Deklinacijske vzporednice** so ločen izračun iz nebesne deklinacije, ne druga oblika antiscij. Orbisa ne določimo brez izbranega vira in konvencije.
 
 ### 8.4 Recepcija, dispozitorji in vladarji
 
