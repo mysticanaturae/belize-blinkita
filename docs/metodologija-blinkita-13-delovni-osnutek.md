@@ -424,3 +424,21 @@ Viri:
 - Valens, *Anthology* II.28, potovanja po Hermippu: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=186
 - Valens, *Anthology* II.29, potovanja v tujino: https://zodiac.stream/library/valens/54-29-on-travel-abroad/
 - Lilly, *Christian Astrology* III.183, natalna presoja potovanj: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-183/
+
+
+## 8.17 Učenje, znanje in raziskovanje
+
+Zgodovinski viri ločijo **kognitivne sposobnosti**, **predmet znanja**, **formalno ali versko izobraževanje** in **korist od uporabe znanja**:
+
+- **Valens:** 9. mesto povezuje z božanskim, tujino, astronomijo, oraklji, vedeževanjem ter skritimi/mističnimi dejavnostmi. To je široka zgodovinska kategorija, ne samo sodobno višje šolstvo. Valens presoja stanje mesta, planete, vladarje in časovne konfiguracije; 9. mesto samo ne določa stopnje izobrazbe ali gotovega poklica.
+- **Lilly, natalna presoja razuma:** *Christian Astrology* III.109 pri wit/understanding posebej obravnava Merkur in njegovo konfiguracijo z Luno ter njuno stanje. V tem poglavju ne enači intelektualne sposobnosti preprosto z 9. hišo.
+- **Lilly, horarno vprašanje o znanju:** Book II pri vprašanju, ali bo nekdo pridobil določeno znanje oziroma ali je njegovo znanje dobro, dodeli 9. hišo predmetu/znanosti in primerja njenega vladarja z Ascendentom, Luno, dostojanstvi ter aspekti. To je presoja konkretnega vprašanja iz karte trenutka, ne natalna meritev inteligence.
+- **Lilly, verska presoja:** natalno poglavje III.142 obravnava religijo posebej prek osi 3./9. hiše, planetov in Jupitra. Zgodovinske verske kategorije moramo ohraniti kot kulturno pogojeno terminologijo.
+
+**Odprto za Blinkita 13:** področje 9. hiše naj ostane ločeno od sposobnosti učenja. Primerjalni profil lahko ločeno pokaže učenje/razumevanje, višji študij in znanstveno zanimanje, religioznost/duhovno prakso ter koristi od znanja. To so področja za razmislek, ne diagnoze ali merila inteligence; njihova preslikava v 13 hiš zahteva ločeno odločitev.
+
+Viri:
+- Valens, *Anthology* IV.12, imena 12 mest: https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/
+- Lilly, *Christian Astrology* III.109, Wit or Understanding: https://krasiancientastrology.com/wp-content/uploads/2016/11/CA-III.pdf#page=57
+- Lilly, *Christian Astrology* II, horarno vprašanje o znanju: https://zodiac.stream/library/lilly/77-if-one-shall-profit-by-his-knowledge-be-it-in-what-kind-it-will/
+- Lilly, *Christian Astrology* III.142, religija v natalni presoji: https://zodiac.stream/library/lilly/146-of-the-religion-of-the-native/
