@@ -206,6 +206,6 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Ptolemy, Tetrabiblos I.7, sekta in Merkur: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html
 - Lilly, sprejem in izrazi tradicionalne astrologije: https://zodiac.stream/library/lilly/21-of-severall-termes-aspects-words-of-art-accidents-and-other-materiall/
 - Lilly, *Christian Astrology*, Book I, Chapter XIX, str. 105–110: glavni aspekti, tabela orbov, aplikacija in separacija: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-19/
-- Lilly, antiscije: https://zodiac.stream/library/lilly/17-of-the-twelve-signes-of-the-zodiack-and-their-manifold-divisions/
+- Lilly, *Christian Astrology*, Book I, Chapter XVI, str. 90–92, antiscije in protiantiscije: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-16/
 - Skyscript, zgodovinske različice trojnosti: https://www.skyscript.co.uk/triplicities.html
 - Lilly, narava in pomeni hiš: https://www.skyscript.co.uk/lilly_houses.html
