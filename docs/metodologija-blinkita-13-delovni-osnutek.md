@@ -561,3 +561,17 @@ Viri: Ptolemaj, *Tetrabiblos* IV.6, https://penelope.uchicago.edu/Thayer/E/Roman
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.15, https://zodiac.stream/library/valens/97-15-on-the-third-and-ninth-place-from-the-ascendant/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Book II, III.90–93, kazala in horarna vprašanja za 3. hišo, https://www.fortunetelling.link/Astrology/Christian_Astrology_1-2.pdf#page=13 ; Lilly III.109, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-109/ ; Dorotej, *Carmen* V.15, https://sevenstarsastrology.com/elections-art-choosing-times-3-dorotheus-letters-teaching/ .
 
+
+
+### 8.27 Ustvarjalnost, užitek in prosti čas
+
+**Lilly — 5. hiša kot veselje in razvedrilo:** *Christian Astrology* I.7 izrecno poveže 5. hišo z užitkom, veseljem in zabavo; našteje tudi pojedine, gostilne, igre in gledališke predstave, skupaj z otroki ter nekaterimi drugimi zgodovinskimi temami. To je konkreten zapis družbenega življenja 17. stoletja, ne moderna definicija »ustvarjalnosti«. V III.170 (profections) opis 5. hiše prav tako poveže z veseljem, razvedrilom in otroki; gre za časovno tehniko, ne splošno natalno lastnost.
+
+**Valens — 5. mesto ni zgolj rekreacija:** *Anthology* IV.12 našteje otroke, prijateljstvo, partnerstvo in dobroto/dar kot teme 5. mesta. V tem seznamu ni Lillyjeve enake eksplicitne poudaritve predstav in zabave. Skupaj razkrivata prekrivanje, ne pa ene izvorne, nespremenljive definicije.
+
+**Ločitev od sorodnih tem:** starševstvo je že v 8.25; zakonsko partnerstvo v 8.24; prijatelji in podporniki v 8.20. Ne bomo teh kategorij ponovno združili v eno 5. hišo. Ljubezenska zabava ali romantično dvorjenje prav tako ni nujno isto kot trajna zveza ali zakonska zaveza.
+
+**Blinkita 13 — predlog in status:** prosti čas, igra, ugodje, nastopanje in ustvarjalno izražanje so predlagana sodobna življenjska področja. »Ustvarjalnost« je nova razširitev Blinkite, ki jo je treba opredeliti z uporabniškimi primeri in preveriti, da se ne prekriva preveč s poklicem, učenjem ali duhovno prakso. Nobenemu področju še ne dodeljujemo določene od 13 hiš; prav tako iz karte ne sklepamo, kako se mora oseba zabavati ali kaj mora ustvarjati.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Lilly III.170, profekcija v 5. hišo, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-170/ .
+
