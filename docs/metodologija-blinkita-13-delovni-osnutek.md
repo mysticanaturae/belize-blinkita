@@ -260,6 +260,15 @@ To so zgodovinske spolno razdeljene klasifikacije avtorjev, ne Blinkitino pravil
 **Negotovost in dodatne variante:** Firmik ima nočni obrat v svoji različici, za ženske pa ločeno obravnavo moža z Marsom in Venero; natančen nočni obrat je v sodobnih povzetkih označen kot negotov. Dorotej II.5–6 ohranja še lote poroke/užitka z drugimi izhodišči. Te formule ne združujemo z zgornjimi brez natančne izdaje in prevoda.
 
 Izračun lota ne potrjuje, da se bo nekdo poročil, ločil ali našel partnerja. Zgodovinska interpretacija je odvisna tudi od vladarja, njegovega stanja in drugih pričevanj karte. Za Blinkita 13 ostajata preslikava in interpretacija odprti; formule se lahko v primerjalnem sloju izračunajo kot ekliptične točke.
+### 8.10 Valensova Lota povzdignjenja in osnove
+
+Valens II.19 opisuje Lot povzdignjenja kot razdaljo od Sonca do Ovna v dnevni karti in od Lune do Bika v nočni karti, ki se nato prenese od Ascendenta. Razlaga ga skupaj z znamenjem in vladarjem lota pri presoji ugleda, položaja in uspeha na izbranem področju.
+
+**Odprta natančnost formule:** uredniške tabele pogosto zapišejo točne tradicionalne stopinje eksaltacije: A + 19° Ovna − Sonce podnevi in A + 3° Bika − Luna ponoči. Valensovo besedilo pa govori o Ovnu oziroma Biku, njegovi primeri pa ponekod kažejo računanje po znamenju, ne nujno po točni stopinji. Kalkulator mora zato označiti, ali uporablja znamenjski začetek ali točno stopinjo eksaltacije; tega ne združimo v neopredeljeno privzeto vrednost.
+
+Lot osnove (Basis) je v Valensu II.23 vezan na najkrajšo razdaljo med Lotom sreče (F) in Lotom duha/Daimon (D): podnevi F→D, ponoči D→F, nato enaka razdalja od Ascendenta (A). Valens navaja, da lok ne presega sedmih znamenj in da je treba vzeti bližjo razdaljo med lotoma. Sodobni prevod in opomba razlagata, da s tem dobimo najkrajši lok in mesto pod obzorjem. Ker sama usmeritev prenosa na zodiakalnem krogu ni povsem samoumevna, to hranimo kot **delovni algoritem**, ki ga moramo preveriti na Valensovih primerih, preden ga kodiramo.
+
+Valens povezuje Basis z življenjsko osnovo, telesnostjo in ugledom; razlaga ga skupaj z Lotoma sreče in duha ter njihovimi vladarji. To je poseben Valensov modul, ne univerzalni lot vseh tradicij. Njegov prenos v 13 sektorjev Blinkita in interpretacija ostajata odprta.
 ## 9. Ophiuchus — stanje pravil
 
 **Dogovorjena simbolna plast Blinkita:** Kiron je simbolni vladar Ophiuchusa. To ni trditev o Lillyjevi ali antični tradicionalni vladavini.
@@ -306,6 +315,9 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Chris Brennan, *Hellenistic Astrology*, chapter 16, family Lots and source variants in Dorotheus, Valens, Paulus and Firmicus: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
 - Dorotheus, *Carmen Astrologicum*, Book II.2–3, Lot of Wedding/Marriage: https://zodiac.stream/library/carmen/32-2-knowledge-of-the-lot-of-the-wedding/
 - Vettius Valens, *Anthology*, Book II.37–38, Marriage Lots: https://zodiac.stream/library/valens/62-37-on-marriage-and-union-and-enjoyment-all-kinds-of-theories-and-all/
+- Vettius Valens, *Anthology* II.18, Lot of Exaltation: https://zodiac.stream/library/valens/43-18-on-the-exaltation-of-the-sun-and-the-moon-toward-happiness/
+- Vettius Valens, *Anthology* II.23, Lot of Basis: https://www.skyscript.co.uk/pdf/pubs/texts/valens/griscti/docs/Valens-Anthologies.pdf#page=173
+- Dorian Gieseler Greenbaum, *The Daimon in Hellenistic Astrology*, Valens lot formula table and editorial notes: https://www.tarothermeneutics.com/tarotliterature/articles/daimon.pdf#page=472
 - Vettius Valens, *Anthologies*, Book II, chapter 3, Lot of Fortune: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=119
 - William Lilly, *Christian Astrology*, Book II, Chapter XXIII, Part of Fortune: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-23/
 - Chris Brennan, *Hellenistic Astrology*, chapter on Lots, source comparison and Fortune/Spirit formulas: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
