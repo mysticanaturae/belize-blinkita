@@ -345,3 +345,14 @@ Viri:
 - Dorotej, *Carmen Astrologicum* I.29.17–29, Dykesova izdaja in uredniške opombe (Lot premoženja ter manjkajoča formula Lota preživetja): https://fr.scribd.com/document/778341034/Dorotheus-Carmen-Astrologicum-Dykes
 - Chris Brennan, *Hellenistic Astrology*, razlaga Lota, izpeljanega iz drugega mesta: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=559
 - Abū Maʿshar in al-Qabīsī, *Introductions to Astrology*, VI.2.31–32: https://agriculturaceleste.com/wp-content/uploads/2025/06/Introductions-to-Traditional-Astrology-Abu-Ma-Shar-Al-Qabisi-B-Dykes-Ed.pdf#page=164
+
+
+## 8.12 Valensov Lot dolga
+
+V *Anthology* II.23 Valens izračuna Lot dolga tako, da vzame lok od Merkurja do Saturna in ga projicira od Ascendenta. V odlomku ne navede obrata formule za nočno karto; zato zapisujemo smer Merkur → Saturn in ne dodajamo sektnega obrata brez dodatnega vira. Besedilo nato razlago poveže s stanjem Lota, njegovim vladarjem in aspekti malefikov ter s povezavami do Fortune, Daimona, Accomplishment/Delovanja in drugih lotov. Lot je zato ozek kazalnik v širšem presojanju materialnih okoliščin, ne samostojna sodba o celotnem finančnem stanju.
+
+Za zgodovinsko zvest prikaz ohranimo Valensovo terminologijo in pri izrazih »prevara« ali »tatvina« povemo, da gre za starodavno moralizirano kategorijo avtorja. Ne preslikujemo je neposredno v sodobne trditve o značaju ali vedenju osebe.
+
+**Odprto za Blinkita 13:** aritmetična formula z ekliptično dolžino je jasna kot tradicionalni izračun, vendar še ne določa, ali naj bo novi sistemski Lot dolga projiciran po tropskem loku, po ekliptični stopinjski meri, ali kako naj se nato razvrsti glede na 13 hiš. Te odločitve ostajajo ločene od izvornega Valensovega pravila.
+
+Vir: Vettius Valens, *Anthology* II.23: https://zodiac.stream/library/valens/48-23-on-the-lot-of-debt/ (primarna prevoda Riley in Zodiac Stream).
