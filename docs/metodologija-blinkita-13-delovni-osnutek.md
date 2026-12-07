@@ -172,6 +172,24 @@ To lahko izrazimo z razliko |δ₁−δ₂| za vzporednico ter |δ₁+δ₂| za 
 
 V zgodovinskem profilu uporabimo vladarje iz izbrane 12-znamenjske tabele. Za Blinkita 13 je treba posebej določiti, kako se vrednoti planet v neenakem ozvezdnem sektorju, kako se obravnava Kiron kot simbolni vladar Ophiuchusa in ali se uvedejo povratne recepcije. Dokler teh pravil ne potrdimo, so dispozitorski izračuni za Ophiuchus **odprti**; ne pripisujemo mu tradicionalnih dignitet.
 
+### 8.5 Loti: Sreča in Duh
+
+Izraz **lot** (pozneje pogosto »arabska točka«) označuje izračunano ekliptično točko, ne fizičnega nebesnega telesa. Zabeležimo uporabljeno tradicijo in formulo.
+
+Najpogostejši helenistični profil, izpričan pri Valensu in Pavlu, uporablja dnevno/nočno obratno smer. Pri ekliptičnih dolžinah v istem koordinatnem okviru, z A = Ascendent, S = Sonce in M = Luna:
+
+| Lot | Dnevna karta | Nočna karta |
+|---|---|---|
+| Sreča | (A + M − S) mod 360° | (A + S − M) mod 360° |
+| Duh/Daimon | (A + S − M) mod 360° | (A + M − S) mod 360° |
+
+To je algebraična oblika usmerjenega loka, projiciranega od Ascendenta. O dnevni/nočni karti odloča položaj Sonca glede na obzorje, ne ura na uri.
+
+**Zgodovinska primerjava:** Lillyjev *Christian Astrology* II.23 sledi Ptolemaju in uporablja formulo Ascendent + Luna − Sonce tako podnevi kot ponoči. Lilly omeni tudi obrnjeno nočno različico, vendar jo pripiše drugim in jo zavrne za svojo metodo. Zato kalkulator ne sme združiti Lillyjeve in helenistične različice v eno privzeto formulo.
+
+Valens povezuje Lot Sreče predvsem s telesom, življenjskimi okoliščinami in dejavnostmi rok, Lot Duha/Daimona pa z dušo, umom in dejanji, povezanimi z namero ter izmenjavo. To so zgodovinski simbolni pomeni, ne empirične obljube.
+
+Za Blinkita 13 lahko točki astronomsko-operativno izračunamo iz enotnih ekliptičnih dolžin, nato pa njuno oznako sektorja določimo z obstoječimi mejami Blinkita. To še ne pomeni, da so potrjene interpretacije lotov v 13 sektorjih ali da se loti preselijo v sistem 13 hiš; ta preslikava in hišna metoda ostajata odprti.
 ## 9. Ophiuchus — stanje pravil
 
 **Dogovorjena simbolna plast Blinkita:** Kiron je simbolni vladar Ophiuchusa. To ni trditev o Lillyjevi ali antični tradicionalni vladavini.
@@ -212,6 +230,9 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Ptolemy, Tetrabiblos I.7, sekta in Merkur: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html
 - Lilly, sprejem in izrazi tradicionalne astrologije: https://zodiac.stream/library/lilly/21-of-severall-termes-aspects-words-of-art-accidents-and-other-materiall/
 - Lilly, *Christian Astrology*, Book I, Chapter XIX, str. 105–110: glavni aspekti, tabela orbov, aplikacija in separacija: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-19/
+- Vettius Valens, *Anthologies*, Book II, chapter 3, Lot of Fortune: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=119
+- William Lilly, *Christian Astrology*, Book II, Chapter XXIII, Part of Fortune: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-23/
+- Chris Brennan, *Hellenistic Astrology*, chapter on Lots, source comparison and Fortune/Spirit formulas: https://libraryofagartha.com/Occultism/%27Aryan%27%20Occultism/Astrology/astrology%20books/Chris%20Brennan%20-%20Hellenistic%20Astrology_%20The%20Study%20of%20Fate%20and%20Fortune.pdf#page=554
 - Lilly, *Christian Astrology*, Book I, Chapter XVI, str. 90–92, antiscije in protiantiscije: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-16/
 - Lilly/Zadkiel, *An Introduction to Astrology*, revidirana izdaja 1852, definicija »zodiacal parallel« in uredniška opomba: https://tianmu.org/good-work-library/aquarian/occult-revival-and-neo-hermeticism/an-introduction-to-astrology-william-lilly
 - Skyscript, zgodovinske različice trojnosti: https://www.skyscript.co.uk/triplicities.html
