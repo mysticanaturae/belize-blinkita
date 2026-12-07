@@ -665,3 +665,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 To je primerjalni opis zgodovinskih sistemov, ne finančno svetovanje ali obljuba bogastva. Pomen drugega življenjskega področja v Blinkitinih 13 hišah in njegova neenakomerna geometrija sta še odprta; ne določamo ga z vnaprejšnjo preslikavo stare druge hiše.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* IV.2, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4a%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
+
+### 8.35 Bližnje okolje, sorojenci, sporočila in krajša potovanja
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 tretje mesto poveže s sorojenci, življenjem v tujini, oblastjo, prijatelji, sorodniki in drugimi temami. Seznam ni enoten sodobni »psihološki profil«. Lilly v *Christian Astrology* I.7 tretji hiši pripiše brate in sestre, sorodnike, sosede, krajša oziroma notranja potovanja, pisma, govorice, glasnike in poročila. V *Christian Astrology* II nato obravnava konkretna horarna vprašanja o teh temah; to je vprašanje-karta, mitte natalna obljuba o dogodkih. Lillyjeva »krajša pot« je razmejena v razmerju do daljših potovanj njegovega časa, ne po sodobnem univerzalnem številu kilometrov.
+
+**Delovna sinteza Blinkita:** bližnje okolje in vsakodnevna izmenjava informacij; sorojenci in bližnje sorodstvo; sosedje; kratke poti in lokalno gibanje. Sorojenci so že podrobneje obravnavani v 8.19, komunikacija in pisanje v 8.26, zato ta modul beleži zgodovinsko združevanje tem in njuna presečišča, ne podvaja njunih razlag. Daljša potovanja, tuje dežele, višje učenje, religija in divinacija sodijo v ločene profile.
+
+Pomeni tretjega mesta niso samodejno pomen treh hiš Blinkita. Ne prenašamo Lillyjevih horarnih sodb v natalno razlago in ne obravnavamo govoric ali znamenj kot dokazov o dejstvih. Preslikava v 13 področij ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Lilly, *Christian Astrology* II, vprašanja tretje hiše, https://www.skyscript.co.uk/pdf/ca1.pdf#page=110 .
