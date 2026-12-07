@@ -547,3 +547,17 @@ Viri: Ptolemaj, *Tetrabiblos* IV.5, https://penelope.uchicago.edu/Thayer/E/Roman
 
 Viri: Ptolemaj, *Tetrabiblos* IV.6, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; Lilly, *Christian Astrology* III.138, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-138/ ; III.182, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-182/ ; Valensov pregled porazdelitve tem za otroke, https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=444 ; Lot otrok: glej 8.8.
 
+
+
+### 8.26 Komunikacija, novice in pisno izražanje
+
+**Valens — bližnje vezi in izmenjave:** v *Anthology* IV.12 3. mesto združi s sorojenci, sorodniki, prijatelji in zadevnimi čustvenimi vezmi; njegova osnovna razdelitev ni sodobna kategorija »komunikacijskega sloga«. V II.15 se 3. in 9. mesto pojavita ob novicah, potovanjih, stikih s tujino in orakljih, vendar v kontekstu časovnih predaj in drugih kazalnikov.
+
+**Lilly — tretja hiša v praksi:** *Christian Astrology* I.7 povezuje 3. hišo s sorojenci, sorodniki, sosedi, kratkimi potmi ter novicami, pismi in poročili. Knjiga II nato te teme razdeli v konkretna horarna vprašanja: ali je govorica resnična, ali bo prispelo sporočilo, kakšen bo nasvet ali kratka pot. To so vprašanja o posameznem dogodku, ne samodejni natalni opis človekove komunikacije. Dorotejova *Carmen Astrologicum* V.15 podaja elektivno pravilo za čas pisanja/poučevanja — Merkur z Luno, brez škodljivcev in v določenem stanju; to je izbira primernega trenutka, ne natalna presoja.
+
+**Ločitev od intelekta:** Lilly III.109 obravnava »wit or understanding« predvsem prek Merkurja in Lune. Ta modul ohrani znanje, učenje in miselne sposobnosti ločeno od vsakodnevnega sporočanja, pisanja, govora ter širjenja informacij. Teme se lahko prekrivajo, vendar niso isti kazalnik.
+
+**Blinkita 13 — predlagane teme:** (1) vsakodnevno izražanje in poslušanje, (2) pisanje in izmenjava informacij, (3) lokalno okolje in kratke poti. To so sodobne uredniške skupine, ne dokazani rezultati iz karte. Odnos s sorojenci ostane ločen pod družinsko temo. Preslikava v 13 hiš in morebitna povezava z Merkurjem ostajata odprti.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.15, https://zodiac.stream/library/valens/97-15-on-the-third-and-ninth-place-from-the-ascendant/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Book II, III.90–93, kazala in horarna vprašanja za 3. hišo, https://www.fortunetelling.link/Astrology/Christian_Astrology_1-2.pdf#page=13 ; Lilly III.109, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-109/ ; Dorotej, *Carmen* V.15, https://sevenstarsastrology.com/elections-art-choosing-times-3-dorotheus-letters-teaching/ .
+
