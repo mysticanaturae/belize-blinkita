@@ -156,7 +156,13 @@ Antiscijo hranimo kot ločeno točko, ne kot fizični položaj telesa. Lilly obr
 
 Ker sta osi definicije sezonski in pripadata tropskemu zodiaku, teh formul ne preslikamo samodejno na neenake ozvezdne sektorje Blinkita 13. Za Blinkita bi morali najprej izrecno določiti novo referenčno os in dokazati, kaj naj bi pomenila; do takrat antiscije ostanejo v zgodovinskem primerjalnem sloju.
 
-**Deklinacijske vzporednice** so ločen izračun iz nebesne deklinacije, ne druga oblika antiscij. Orbisa ne določimo brez izbranega vira in konvencije.
+**Deklinacijske vzporednice — ločen zgodovinski in računski modul:** Lillyjev *Christian Astrology* (1647) opisuje tudi »mundane parallel«, ki je enaka razdalja od meridiana in ni isto kot deklinacijska vzporednica. Poznejša, Zadkielova revidirana izdaja *An Introduction to Astrology* (1852), ki ni neposreden prepis nespremenjenega Lillyjevega izvirnika, opredeli »zodiacal parallel« kot enako deklinacijo glede na nebesni ekvator. Zato v enciklopediji natančno navedemo izdajo in ne združujemo obeh pomenov.
+
+Računsko lahko kot ločeno geometrijo prikažemo:
+- vzporednico: deklinaciji sta enaki po predznaku in blizu po velikosti;
+- protuvzporednico: deklinaciji sta nasprotnega predznaka in blizu po absolutni velikosti.
+
+To lahko izrazimo z razliko |δ₁−δ₂| za vzporednico ter |δ₁+δ₂| za protuvzporednico. δ mora biti iz istega datuma/koordinatnega standarda za oba telesa. Orb ostane izrecna nastavitev, saj ga tukaj ne razglašamo za Lillyjevo pravilo ali univerzalni standard.
 
 ### 8.4 Recepcija, dispozitorji in vladarji
 
