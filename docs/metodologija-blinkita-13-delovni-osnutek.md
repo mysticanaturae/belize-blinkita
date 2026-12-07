@@ -575,3 +575,15 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Lilly III.170, profekcija v 5. hišo, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-170/ .
 
+
+
+### 8.28 Sanje in notranje podobe
+
+**Lilly — dve različni nalogi:** *Christian Astrology* III.143 obravnava natalno nagnjenost oziroma značilnosti sanj prek planetarnih pokazateljev. Book II, poglavji LXXVII–LXXVIII, pa sta horarni: odgovarjata na konkretno vprašanje, ali sanje kaj pomenijo oziroma kaj pomenijo strašljive sanje. Horarne metode ne prenašamo v natalni profil; Lillyjevi sklepi o napovedni veljavnosti sanj ostajajo zgodovinska astrologija.
+
+**Artemidor — sanjska razlaga zunaj natalne astrologije:** *Oneirocritica* (2. stoletje n. št.) je samostojen priročnik za razlago sanj, ne natalna karta ali hišni sistem. V I.1 razlikuje sanje, ki odražajo trenutno stanje/izkušnjo (enhypnion), od alegoričnih preroških sanj (oneiros), ki naj bi napovedovale prihodnje dogodke. Delo je pomemben primarni vir za zgodovino antične kulture in razlage sanj, ne dokaz, da so sanje preroške.
+
+**Blinkita 13 — predlagana sodobna obravnava:** ločimo (1) zapis in priklic sanj, (2) čustva/teme, ki jih sanje odsevajo, (3) simbolno ali duhovno osebno razlago in (4) trditev o prerokovanju. Prve tri so lahko refleksivna orodja, če so jasno predstavljene kot osebna interpretacija; četrte ne smemo potrditi kot dejstvo iz karte ali sanjskega simbola. Noben astrološki pokazatelj ne diagnosticira motnje spanja ali duševnega zdravja. Preslikava na 13 hiš ostaja odprta; to področje morda sodi v enciklopedijo orodij, ne v eno samo življenjsko hišo.
+
+Viri: Lilly, *Christian Astrology* III.143, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-143/ ; horarni II.77–78, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-77/ in https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-78/ ; Artemidor, *Oneirocritica* I.1, https://www.attalus.org/translate/artemidorus.html ; sodobna akademska obravnava, https://academic.oup.com/book/40085 .
+
