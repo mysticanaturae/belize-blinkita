@@ -725,3 +725,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 **Meja Blinkite:** ne napovedujemo smrti, časa ali načina smrti, samopoškodovanja, nasilja ali življenjske dobe. Lillyjeve in Ptolemajeve zgodovinske tehnike umrljivosti hranimo samo v enciklopedičnem kontekstu in jih ne pretvorimo v uporabniške rezultate. Preslikava v 13 življenjskih področij ostaja odprta; finančni sklopi in zgodovinska smrtna tematika ostanejo ločeni.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* IV.1–2 and IV.9, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4C%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
+
+### 8.41 Dolga potovanja, učenje in širši duhovni svet
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 deveto mesto poveže s potovanjem v tujino, koristmi od tujcev, božanskim in kraljevskim pokroviteljstvom, astronomijo, oraklji, vedeževanjem ter skritimi oziroma mističnimi zadevami. V IV.15 posebej primerja tretje in deveto mesto pri potovanju. Lilly v *Christian Astrology* I.7 deveto hišo poveže z dolgimi potovanji čez morje, duhovščino, tujimi deželami, sanjami in videnji, knjigami, učenjem ter cerkvenimi službami. Ptolemaj v *Tetrabiblos* IV.8 ločeno obravnava potovanja v tujino; ne uporablja samo hišnega kataloga.
+
+**Delovna sinteza Blinkita:** daljše poti in bivanje zunaj domačega okolja; formalno ali poglobljeno učenje; srečevanje z drugačnimi kulturnimi in verskimi pogledi; iskanje smisla in sistematično raziskovanje neznanega. To so sodobne združitvene oznake: ne pomenijo, da vsak vir vse našteto pripisuje devetemu mestu na enak način. Kratke poti in bližnje okolje so v 8.35; sanje v 8.28; religija in duhovna praksa v 8.23. Valensove astrologija, oraklji in vedeževanje so zgodovinske dejavnosti, ne potrditev njihove znanstvene veljavnosti.
+
+Potovanj ne napovedujemo kot gotovega izida, niti jih ne povezujemo z nevarnostjo brez neodvisnih dejstev. Preslikava v trinajst področij ostaja odprta; dolgo potovanje, izobraževanje in duhovno iskanje lahko ostanejo ločena življenjska področja.
+
+Viri: Valens, *Anthology* IV.12 in IV.15, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Ptolemy, *Tetrabiblos* IV.8, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4C%2A.html .
