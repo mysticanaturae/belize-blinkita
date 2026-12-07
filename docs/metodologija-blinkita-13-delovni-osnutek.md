@@ -213,5 +213,6 @@ Odprte odločitve, ki jih ne smemo predstaviti kot zaključene:
 - Lilly, sprejem in izrazi tradicionalne astrologije: https://zodiac.stream/library/lilly/21-of-severall-termes-aspects-words-of-art-accidents-and-other-materiall/
 - Lilly, *Christian Astrology*, Book I, Chapter XIX, str. 105–110: glavni aspekti, tabela orbov, aplikacija in separacija: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-19/
 - Lilly, *Christian Astrology*, Book I, Chapter XVI, str. 90–92, antiscije in protiantiscije: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-16/
+- Lilly/Zadkiel, *An Introduction to Astrology*, revidirana izdaja 1852, definicija »zodiacal parallel« in uredniška opomba: https://tianmu.org/good-work-library/aquarian/occult-revival-and-neo-hermeticism/an-introduction-to-astrology-william-lilly
 - Skyscript, zgodovinske različice trojnosti: https://www.skyscript.co.uk/triplicities.html
 - Lilly, narava in pomeni hiš: https://www.skyscript.co.uk/lilly_houses.html
