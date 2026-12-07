@@ -508,3 +508,15 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 **Blinkita 13 — meja in odprta odločitev:** če aplikacija ohrani zgodovinski arhiv, naj te vsebine označi kot zgodovinske teorije, brez napovedovanja bolezni, plodnosti, invalidnosti, življenjske dobe ali smrti. Trenutno ni potrjeno novo 13-hišno področje za zdravje in ni določena nobena interpretativna preslikava v neenake sektorje Blinkite. Astronomsko natančen položaj ne spremeni statusa astrološke metode v medicinsko dokazano orodje. Zdravstvene težave sodijo k usposobljenemu zdravstvenemu strokovnjaku.
 
 Viri: Ptolemaj, *Tetrabiblos* III.11–12, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3C%2A.html ; III.1–3, splošni vrstni red in metoda natalne presoje, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3a%2A.html ; Lilly, *Christian Astrology* III.106, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-106/ .
+
+### 8.23 Religija, duhovna praksa in vedeževanje
+
+**Valens — 9. mesto ima več plasti:** *Anthology* IV.12 ga povezuje z Bogom, astrologijo, oraklji, božanskimi prikazovanji, vedeževanjem in mističnimi/skritimi zadevami. V II.15 opisuje rituale, molitve in oraklje v povezavi z 9. ali 3. mestom; presojo spreminjajo drugi kazalniki. Zato »duhovnost« ni edina ali enotna oznaka 9. mesta.
+
+**Lilly — religija v krščanskem okviru:** *Christian Astrology* III.142 presoja religioznost prek 3. in 9. hiše, planetov v njih ter Jupitra. Lilly izrecno zapiše, da zvezde po njegovem ne vsilijo posameznikove vere, temveč le kažejo naravno nagnjenost. Njegov opis je zgodovinski krščanski pogled, ne nevtralna medverska lestvica. V istem poglavju omenja prerokovanje in vedeževanje, ki ju beležimo ločeno.
+
+**Ptolemaj — širša kozmološka kategorija:** 9. hišo označi kot mesto »Boga«; to ni enako Lillyjevi krščanski natalni sodbi o pravovernosti. Religiozna praksa, filozofsko/mistično zanimanje in vedeževanje niso ista tema.
+
+**Blinkita 13 — predlagana razčlenitev:** (1) osebna vera ali verska pripadnost, (2) duhovna ali kontemplativna praksa, (3) filozofsko/skrivnostno raziskovanje in (4) vedeževanje kot veščina oziroma kulturna praksa naj bodo ločene teme. To je uredniški predlog Blinkite, ne starodavna taksonomija. Ne določamo »pravilne« vere, duhovnega statusa ali paranormalne sposobnosti iz rojstne karte. Preslikava v 13 hiš ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.15, https://zodiac.stream/library/valens/97-15-on-the-third-and-ninth-place-from-the-ascendant/ ; Lilly, *Christian Astrology* III.142, https://zodiac.stream/library/lilly/146-of-the-religion-of-the-native/ ; Ptolemaj, *Tetrabiblos*, 9. hiša, https://www.rybn.org/ANTI/ADMXI/documentation/ADMXI/IV.ALGORITHMS/HADES/ASTROLOGY/TETRABIBLOS/1822_Ptolemy_-_Tetrabiblos.pdf#page=167 .
