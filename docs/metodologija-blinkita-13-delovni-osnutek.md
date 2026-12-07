@@ -631,3 +631,17 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://zodiac.stream/library/lilly/8-of-the-twelve-houses-their-nature-and-signification/ ; III.130, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-130/ .
 
+
+
+### 8.32 Dolgovi, skupno premoženje, dediščina in izguba
+
+**Valens — 8. mesto:** *Anthology* IV.12 našteje smrt, korist od umrlih, sojenje/preizkušnjo in bolezen. V II.20 posebej obravnava 11. mesto od Lotu Sreče kot pridobitev in premoženje, pri čemer navaja tudi dediščino in darove. To sta različni analitični plasti; ne gre za eno samo splošno »osmo hišo denarja«.
+
+**Lilly — zapuščina in pravni prenosi:** *Christian Astrology* I.7 opisuje 8. hišo kot posest umrlih, oporoke, volila, dediščino in doto; dodaja smrt, strah in tesnobo. V III.115 osmo hišo uvrsti med možne vire bogastva oziroma izgube (npr. nepričakovano dediščino), poleg drugih hišnih virov. Horarne odločitve o dolgu ali dediščini zahtevajo konkretno vprašanje in ne pomenijo, da natalna 8. hiša napove dogodek.
+
+**Ločitev od osebnih financ:** 2. hiša/loti, obravnavani v finančnih modulih 8.10–8.12, se nanašajo na lastne vire, zaslužek ali dolgove po posameznih zgodovinskih formulah. Dediščina, dote, sredstva umrlih in druga sredstva, ki pripadajo drugim ali se prenesejo, so drug sklop. Sodoben »skupni denar para« je dodatna analogija, ki zahteva samostojno utemeljitev; ne smemo ga samodejno izenačiti z dediščino ali smrtjo.
+
+**Blinkita 13 — predlog in meja:** za refleksivno, nemedicinsko področje lahko ločimo (1) obveznosti in dolgove, (2) skupne finance/pravne finančne dogovore, (3) dediščino in prenos premoženja ter (4) izgubo, žalovanje in spremembo po zaključku. Četrta točka je sodobna podporna tema, ne astrološka napoved. Smrt, način ali čas smrti, samopoškodovanje in nevarnost ne bodo napovedovani iz karte. Loti dolga ostanejo v svojih virih in formulah; ne pripišemo jih avtomatično 8. hiši. Preslikava v 13 hiš ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.20, https://pdfcoffee.com/valens-anthologies-annotated-pdf-free.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; III.115, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-115/ .
+
