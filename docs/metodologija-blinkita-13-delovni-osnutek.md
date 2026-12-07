@@ -705,3 +705,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 Zgodovinske astrološke metode ne uporabljamo za diagnozo, določanje vzroka ali trajanja bolezni, izbiro zdravljenja ali napoved zdravstvenega izida. Bolezen in delo nista ena sama življenjska tema, njuna preslikava v Blinkitinih 13 hiš pa ostaja odprta.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Ptolemy, *Tetrabiblos* III.12, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3C%2A.html .
+
+### 8.39 Partnerstva, zveze in odnos ena na ena
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 sedmo mesto poimenuje Descendent in ga poveže z zakonom, uspehom, ljubezensko zvezo z žensko, prijateljstvom in potovanjem. Lilly v *Christian Astrology* I.7 sedmo hišo uporablja za zakon in ljubezenska vprašanja, pa tudi za pogodbe, odprte nasprotnike, tožbe in spore; v II. knjigi poda konkretne horarne postopke. To so različne vrste vprašanj, ne trditev, da je vsak partner nasprotnik. Ptolemaj v *Tetrabiblos* IV.5 obravnava zakonsko zvezo kot natalno temo in združljivost/odnos s tedanjimi planetarnimi in družbenimi predpostavkami; vloga Lune in Sonca je pri njem spolno asimetrična.
+
+**Delovna sinteza Blinkita:** vzajemna zveza, zaveza in sodelovanje ena na ena; dogovor, pogodba ali pravni spor pa sta sorodni, vendar ločeni obliki odnosa. Partnerstvo in zakon sta podrobneje obravnavana v 8.24, nasprotniki in meje v 8.21. Sedmo mesto je uporabno primerjalno vozlišče teh tem, ne razlog za njihovo zlitje ali za domnevo, da karta razkriva nevarnost, nasilje ali značaj druge osebe.
+
+Stare natalne in horarne metode vodimo ločeno. Zgodovinske spolne in zakonske norme označimo kot kontekst vira, ne kot pravila Blinkita. Dokončna razmejitev in preslikava v 13 hiš ostajata odprti.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* IV.5, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
