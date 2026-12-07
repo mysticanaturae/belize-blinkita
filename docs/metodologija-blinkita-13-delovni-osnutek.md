@@ -391,3 +391,22 @@ Viri:
 - Valens, *Anthology* II.20, 11. mesto od Fortune kot pridobivalno: https://zodiac.stream/library/valens/45-20-on-the-11th-place-of-fortune-toward-happiness/
 - Valens, *Anthology* II.19, Fortune/Daimon in izpeljana mesta: https://zodiac.stream/library/valens/44-19-on-the-lot-of-fortune-and-of-the-daimon-toward-happiness-and-the/
 - Valens, *Anthology* IV.4, Daimon in časovna obdobja za delo/rang: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=328
+
+
+## 8.15 Delo, poklic, sredstva in ugled: Valens in Lilly
+
+Zgodovinska primerjava loči vprašanja »kaj človek počne«, »kako si služi«, »kakšen položaj dosega« in »kakšna sredstva ima«:
+
+- **Valens:** Lot Daimona in njegov vladar sta pomembna za dejavno življenje. V IV.4 Valens pravi, da se dejavnosti presojajo posebej iz Daimona in njegovega vladarja, pri časovnem določanju pa z razdelitvami in konfiguracijami. Z Lotom Fortune primerja telesno/materialno stanje; mesta, izpeljana od Fortune, dodajo rank in pridobivanje. Gre za večplastno presojanje, ne en poklicni lot.
+- **Lilly, natalna metoda:** *Christian Astrology* III.148 najprej išče significatorje poklicne veščine med Marsom, Venero in Merkurjem, z upoštevanjem njihovih položajev v 10., 1. ali 7. hiši, dostojanstev in povezav z Luno. Nato upošteva znamenje in hišo vladarja MC ter planetarne povezave. III.149 uporablja narave planetov, znamenj in njihove kombinacije za opis vrste dejavnosti ter presojo moči significatorja za ugled/uspeh. Te sezname je treba brati v kontekstu družbe 17. stoletja, ne kot današnji katalog poklicev.
+- **Lilly, horarna metoda:** *Christian Astrology* II.84 odgovarja na vprašanje o primernem poklicu iz karte časa vprašanja. To je druga naloga in druga karta kot natalna presoja v III.148–149. Ne združujemo ju v eno formulo.
+- **Ločena finančna plast:** Lilly drugo hišo povezuje z denarjem, imetjem, dobičkom in izgubo; deseto s poklicem/trgovino, funkcijo in ugledom. Šesta hiša v njegovem seznamu zajema zlasti bolezen, služabnike in malo živino, zato je ne obravnavamo kot univerzalni samostojni kazalnik sodobne zaposlitve.
+
+**Odprto za Blinkita 13:** delovni model lahko pokaže štiri ločena izhodišča (dejavnost, javni položaj, materialni viri, vsakodnevna služba), vendar še ne prenašamo Lillyjevih tropskih dostojanstev ali Valensovega 12-mestnega kroga na 13 sektorjev. Najprej bomo določili, kateri položaji so astronomsko izračunani in kateri so interpretativne zgodovinske plasti.
+
+Viri:
+- Valens, *Anthology* IV.4, Daimon in dejavno življenje: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=328
+- Lilly, *Christian Astrology* III.148, rojstni poklic: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-148/
+- Lilly, *Christian Astrology* III.149, poklicne aforizme: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-149/
+- Lilly, *Christian Astrology* II.84, horarno vprašanje o primernem poklicu: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-2-chapter-84/
+- Lilly, *Christian Astrology* I.7, hišne signifikacije 2. in 10. hiše: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/
