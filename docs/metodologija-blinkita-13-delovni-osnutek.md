@@ -735,3 +735,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 Potovanj ne napovedujemo kot gotovega izida, niti jih ne povezujemo z nevarnostjo brez neodvisnih dejstev. Preslikava v trinajst področij ostaja odprta; dolgo potovanje, izobraževanje in duhovno iskanje lahko ostanejo ločena življenjska področja.
 
 Viri: Valens, *Anthology* IV.12 in IV.15, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Ptolemy, *Tetrabiblos* IV.8, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4C%2A.html .
+
+### 8.42 Delovanje, poklic in javni položaj
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 deseto mesto poveže z delovanjem, ugledom, napredovanjem, spremembo in inovacijo. Lilly v *Christian Astrology* I.7 desetemu mestu pripiše čast, dostojanstvo, urad, oblast in poklic oziroma obrt; v natalni III. knjigi obravnava poklic in ugled, v horarni II. knjigi pa vprašanja o službi, uradu ali napredovanju. Ptolemaj v *Tetrabiblos* IV.4 posebej obravnava kakovost delovanja oziroma zaposlitve ter uporablja več označevalcev; njegovega poglavja ne enačimo z enim samim hišnim pomenom.
+
+**Delovna sinteza Blinkita:** usmerjeno delovanje in prispevek v svetu; poklicna ali ustvarjalna pot; javna odgovornost, vidnost in vpliv; priznanje, ugled ali sprememba družbenega položaja. Ugled in javno priznanje sta podrobneje obravnavana v 8.30, delovni pogoji in vsakodnevne obveznosti v 8.31. Ta modul poveže pojme, ki jih stare tradicije pogosto združujejo, vendar niso sopomenke: zaposlitev ni nujno poklicna identiteta, javna prepoznavnost ni nujno čast, delovanje pa ni nujno plačano delo.
+
+Stare razlage »časti«, »dostojanstva« in »napredovanja« odsevajo hierarhične družbe, državno službo, razredne položaje in spolne omejitve svojega časa. Teh meril ne prenašamo kot univerzalnih lestvic vrednosti ljudi. Natalne razlage ločimo od horarnega vprašanja, ali bo določena služba ali položaj dosežen. Pomen desetega mesta v trinajstih življenjskih področjih Blinkita ostaja odprt.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* IV.4, https://sacred-texts.com/book/ptolemy-s-tetrabiblos/chapter-iv-the-quality-of-employment ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Lilly, natalni poklic in ugled, III.184, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-184/ .
