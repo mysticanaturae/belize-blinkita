@@ -617,3 +617,17 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.2, https://zodiac.stream/library/valens/151-2-on-the-twelve-turning-for-the-topic-of-action-and-inaction/ ; Ptolemaj, *Tetrabiblos* IV.1–3, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4A%2A.html ; Lilly, *Christian Astrology* III.144, https://zodiac.stream/library/lilly/148-whether-the-native-shall-have-dignity-or-preferments-or-none-at-all/ ; III.146, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-146/ ; III.147, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-147/ .
 
+
+
+### 8.31 Vsakodnevne obveznosti, služenje in delovni pogoji
+
+**Valens — 6. mesto:** *Anthology* IV.12 ga poveže s služabniki, poškodbami, sovraštvom, trpljenjem in boleznijo. V seznamu ni sodobnega sklopa »dnevna rutina, navade, produktivnost«. II.2 prav tako poudari, da se pomen mesta spreminja pri izpeljanem štetju od drugih oseb.
+
+**Lilly — 6. hiša:** *Christian Astrology* I.7 našteje služabnike, dnevne delavce, najemnike/kmete in pastirje, manjšo živino ter bolezen in njeno takratno presojo; III.130 obravnava služabnike in majhne živali v natalnem poglavju. To odraža hierarhično družbo, v kateri je delo služabnikov obravnavano z vidika gospodarja. Ne preslikamo ga nekritično v sodobno službo, sodelavce ali prekarnost.
+
+**Ločitev od drugih modulov:** bolezen/telesna konstitucija je že obravnavana v 8.22 in ni del nove interpretacije delovne rutine. Poklic, spretnost in karierna smer so v 8.15; javni ugled je v 8.30. »Vsakodnevno delo« lahko pomeni neplačano skrb, gospodinjstvo, prostovoljstvo ali ponavljajoče se naloge, zato ga ni primerno enačiti s kariero ali služabništvom.
+
+**Blinkita 13 — predlog:** kot novo področje lahko raziskujemo (1) vsakodnevne obveznosti in ritem, (2) skrbno delo in storitve, (3) razmerje med naporom, počitkom in vzdržnostjo ter (4) delovne pogoje in neenakost moči. To niso potrjeni tradicionalni pomeni, ampak sodobna interpretativna zasnova. Ne bomo predpisovali »pravilne produktivnosti« ali vrednotili človeka po tem, koliko služi drugim. Zdravstvene diagnoze in napovedi ostanejo izključene. Preslikava v 13 hiš ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://zodiac.stream/library/lilly/8-of-the-twelve-houses-their-nature-and-signification/ ; III.130, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-130/ .
+
