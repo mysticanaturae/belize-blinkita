@@ -645,3 +645,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; II.20, https://pdfcoffee.com/valens-anthologies-annotated-pdf-free.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; III.115, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-115/ .
 
+
+### 8.33 Ascendent, utelešena prisotnost in osebno delovanje
+
+**Zgodovinsko:** Valens v opisu prvega mesta (Horoskopos) poveže Ascendent z življenjem, telesom in krmilom oziroma usmerjanjem življenja. Ptolemaj pri presoji telesne konstitucije obravnava Ascendent skupaj z Luno in njunima vladarjema; to je del njegovega zgodovinskega sistema, ne sodobna klinična metoda. Lilly v *Christian Astrology* I.7 prvi hiši pripiše življenje in telo, v horarni praksi pa vladarja Ascendenta uporablja tudi kot označevalca spraševalca. Natalne, horarne in telesno-konstitucijske rabe zato beležimo ločeno.
+
+**Predlog področja Blinkita:** osebna navzočnost, začetek samostojnega delovanja, način vstopanja v okoliščine in utelešena izkušnja. Beseda »identiteta« je lahko sodobna razlagalna bližnjica, vendar je ne predstavljamo kot dobesedni starodavni pomen. Hiša je življenjsko področje; znamenje oziroma ekliptični sektor na njenem začetku je ločen opisni sloj. Ascendent ni isto kot njegovo znamenje, vladar ali prva hiša kot celota.
+
+Telesne navedbe so zgodovinska pričevanja, ne zdravstvena diagnoza, napoved zdravja ali nadomestilo za strokovno obravnavo. Zdravstvene tradicije ostanejo v ločenem modulu 8.22. Osebni pomen področja je treba še preveriti v primerjalnih profilih; preslikava v dokončni sistem 13 hiš ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* III.1–3, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3A%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
