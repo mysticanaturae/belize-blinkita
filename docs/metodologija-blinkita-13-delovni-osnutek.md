@@ -459,3 +459,16 @@ Viri:
 - Valens, *Anthology* II.33, zgodovinsko poglavje o ločitvi staršev: https://zodiac.stream/library/valens/58-33-on-separation-of-parents/
 - Lilly, *Christian Astrology* III.126, odnos staršev do otroka: https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-126/
 - Dorotej, *Carmen Astrologicum* I.13–15, starševski loti: https://krasiancientastrology.com/wp-content/uploads/2016/11/dorotheus1.pdf#page=8
+
+
+### 8.19 Sorojenci: število, stanje in odnos
+
+**Dorotej in Valens — lot kot dodatni kazalnik:** oba izročila poznata Lot sorojencev, ki se računa iz loka Saturn–Jupiter, projiciranega od Ascendenta. Dorotejeva različica ohranja isto smer podnevi in ponoči; Valensova jo ponoči obrne. Lot ni samostojen števec: presoja zahteva tudi znamenje, njegovega vladarja in druge povezave. Dorotej posebej obravnava naklonjenost oziroma skladnost med sorojenci prek vladarja lota.
+
+**Lilly, *Christian Astrology* III.118–121:** kot glavne označevalce uporablja 3. hišo, njenega vladarja in planete v njej; Mars je splošni označevalec bratov, Luna sester. III.118 presoja možno številčnost po plodnosti planetov in znamenj. III.119 ločeno obravnava stanje sorojencev, III.120 odnos med njimi in domačinom, III.121 pa število. Lilly poda tudi izjemo, kadar spraševalec želi vedeti o prihodnjih sorojencih iste matere. V dodatnem natalnem primeru III.178 sam prizna, da je število težko oceniti iz karte starejšega sorojenca.
+
+**Omejitev za primerjavo:** horarno poglavje II.29 o tem, ali se spraševalec in sorojenec razumeta, je karta vprašanja, ne natalna metoda; ne združujemo ga z III.118–121. Prav tako starodavnih napovedi o smrti, spolu ali številu sorojencev ne prikazujemo kot gotovih dejstev.
+
+**Blinkita 13 — odprta pravila:** življenjsko področje sorojencev ostane ločeno od znamenj. Predlagano je, da razlikujemo (1) število oziroma širšo sestavo družine, (2) kakovost odnosov, (3) podporo ali napetosti ter (4) vlogo širšega sorodstva; to je oblikovna odločitev Blinkite, ne sklep iz zgodovinskega vira. Še nismo določili, kateri kazalniki veljajo v 13 hišah, ali lot sorojencev ohrani klasično formulo in kako se izognemo dobesednim napovedim.
+
+Viri: Valens, *Anthology* II.40, https://zodiac.stream/library/valens/65-40-on-brothers/ ; Dorotej, *Carmen Astrologicum* I, Lot sorojencev in poglavje o naklonjenosti, https://krasiancientastrology.com/wp-content/uploads/2016/11/dorotheus1.pdf#page=11 in https://zodiac.stream/library/carmen/21-20-knowing-the-love-of-the-brothers/ ; Lilly, *Christian Astrology* III.118–121, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-118/ , https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-119/ , https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-120/ , https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-121/ ; Lilly III.178, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-3-chapter-178/ .
