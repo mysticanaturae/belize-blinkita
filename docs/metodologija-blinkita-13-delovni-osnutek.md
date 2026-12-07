@@ -675,3 +675,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 Pomeni tretjega mesta niso samodejno pomen treh hiš Blinkita. Ne prenašamo Lillyjevih horarnih sodb v natalno razlago in ne obravnavamo govoric ali znamenj kot dokazov o dejstvih. Preslikava v 13 področij ostaja odprta.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ ; Lilly, *Christian Astrology* II, vprašanja tretje hiše, https://www.skyscript.co.uk/pdf/ca1.pdf#page=110 .
+
+### 8.36 Starši, dom, korenine in zasebno okolje
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 četrto mesto poveže z ugledom, otroki, lastno ženo in starejšimi, delovanjem, mestom, hišo, posestjo, prebivališči ter spremembami kraja; njegov seznam vključuje tudi nevarnosti, smrt in zaprtje. Te zadnje teme beležimo kot del zgodovinskega besedila, ne kot priporočilo za napovedovanje smrti ali nasilja. Lilly v *Christian Astrology* I.7 četrto hišo poveže s starši, zemljišči in nepremičninami ter z izidom oziroma koncem vprašane zadeve; II. knjiga vsebuje konkretne horarne sodbe o zemljiščih in hišah. Ptolemaj v *Tetrabiblos* III.4 starše obravnava v ločenem poglavju in uporablja planetarna označevalca (Sonce in Saturn za očeta, Luno in Venero za mater); njegove razlage ne smemo poenostaviti v trditev, da je pri njem ves starševski pomen četrta hiša.
+
+**Delovna sinteza Blinkita:** družinski izvor in starši; dom, prebivališče, zasebno okolje ter občutek korenin; zemlja in nepremičnine kot materialni vidik bivanja. Tema doma se navezuje na 8.29, družinski loti na 8.8. Ta modul razlikuje družinsko razmerje od fizičnega kraja in lastnine; ne določa, da mora posamezna tema soditi v eno samo hišo.
+
+Starodavne razlage odsevajo svoje družbene ureditve in pogosto predpostavljajo določene spolne, zakonske ter lastninske vloge. Ohranimo jih kot zgodovinske vire, ne kot nevtralne univerzalne resnice. Smrt, zaprtje, nasilje ali izguba se ne napovedujejo iz karte. Preslikava v trinajst življenjskih področij ostaja odprta.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* III.4, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/3A%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
