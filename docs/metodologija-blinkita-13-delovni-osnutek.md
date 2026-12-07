@@ -373,3 +373,21 @@ Viri:
 - Vettius Valens, *Anthology* II.24, Lot tatvine: https://zodiac.stream/library/valens/49-24-lot-of-theft/
 - Vettius Valens, *Anthology* II.25, Lot prevare: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=177
 - Vettius Valens, *Anthology* II.23, Lot dolga in kontekst drugih lotov: https://zodiac.stream/library/valens/48-23-on-the-lot-of-debt/
+
+
+## 8.14 Valensov Lot Daimona in mesto Delovanja/Pridobivanja
+
+V Valensovem besedilu je treba ločiti tri pojme, ki jih lahko prevodi ali sekundarni viri zlivajo:
+
+- **Lot Daimona (Spirit):** izračunana točka. Valens ga izračuna po dnevni/nočni formuli, obrnjeni glede na Lot Fortune, nato presoja točko, njenega vladarja in položaj. Povezuje ga z namero, dejavnostjo, ugledom ter časovnimi obdobji delovanja.
+- **Mesto Delovanja/Pridobivanja:** ni dodatna izračunana točka. Valens pove, da je 11. mesto, šteto od Lota Fortune, mesto pridobivanja oziroma dajanja dobrin; v nekaterih prevodih in razlagah se uporablja tudi izraz »Place of Accomplishment«. Oznako je treba povezati z mestom v izpeljanem krogu od Fortune, ne z novim lokom med planeti.
+- **Deseto mesto od Fortune:** Valens ga primerja z MC oziroma mestom ugleda/ranga v Fortune-krogu. Lot Daimona in njegovo mesto sta pomembna pri presoji delovanja, vendar to ne pomeni, da je Daimon isto kot 10. ali 11. mesto.
+
+Valensov II.20 poudarja 11. mesto od Fortune pri pridobivanju in dobrinah; II.19 in IV.4 povežeta Daimon z delovanjem, zaposlitvijo in ugledom ter uporabljata mesta, izpeljana od Fortune/Daimona. To so ločeni, vendar povezani sloji, ne en sam »Lot uspeha«.
+
+**Odprto za Blinkita 13:** zgodovinsko primerjalni prikaz ohrani Valensovo dvanajstmestno štetje v zodiakalnih znamenjih. Lastna možnost Blinkita 13 bi bila izpeljati 13-mestni krog od Fortune po trinajstih hišah, vendar to spremeni tradicionalno tehniko in potrebuje ločeno ime, formulo ter preizkus. Dokler tega ne utemeljimo, 11. mesto od Fortune ni avtomatično enako 11. hiši natalne karte Blinkita.
+
+Viri:
+- Valens, *Anthology* II.20, 11. mesto od Fortune kot pridobivalno: https://zodiac.stream/library/valens/45-20-on-the-11th-place-of-fortune-toward-happiness/
+- Valens, *Anthology* II.19, Fortune/Daimon in izpeljana mesta: https://zodiac.stream/library/valens/44-19-on-the-lot-of-fortune-and-of-the-daimon-toward-happiness-and-the/
+- Valens, *Anthology* IV.4, Daimon in časovna obdobja za delo/rang: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=328
