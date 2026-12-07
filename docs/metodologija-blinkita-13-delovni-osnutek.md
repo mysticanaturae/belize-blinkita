@@ -715,3 +715,13 @@ Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-t
 Stare natalne in horarne metode vodimo ločeno. Zgodovinske spolne in zakonske norme označimo kot kontekst vira, ne kot pravila Blinkita. Dokončna razmejitev in preslikava v 13 hiš ostajata odprti.
 
 Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* IV.5, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4B%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
+
+### 8.40 Zapuščine, skupna sredstva in zgodovinska smrtna tematika
+
+**Zgodovinsko:** Valens v *Anthology* IV.12 osmo mesto poveže s smrtjo, koristjo od pokojnih, sojenjem in boleznijo; v nadaljevanju istega poglavja obravnava dediščino skozi svoje časovne postopke. Lilly v *Christian Astrology* I.7 osmo hišo poveže s premoženjem pokojnih, oporokami, zapuščinami, doto in smrtjo; horarna vprašanja v II. knjigi vključujejo tudi strah in vprašanja o smrti. Ptolemaj razpravlja o pridobivanju in izgubljanju premoženja v *Tetrabiblos* IV.1–2, kakovost smrti pa obravnava ločeno v IV.9. Zato osmega mesta ne smemo obravnavati kot univerzalni edini kazalec smrti ali kot sopomenko za vse skupne finance.
+
+**Delovna sinteza Blinkita:** premoženje in obveznosti, ki prehajajo med osebami ali po smrti; zapuščine in razdelitev skupnih sredstev; pravne in čustvene posledice skupnih finančnih vezi. Lastni viri in pridobivanje so v 8.34; dolgovi, skupno premoženje, dediščina ter izguba so popisani v 8.32. Ta modul pojasni, zakaj so se določene teme v starih hišnih katalogih prekrivale; ne dodaja nove napovedne tehnike.
+
+**Meja Blinkite:** ne napovedujemo smrti, časa ali načina smrti, samopoškodovanja, nasilja ali življenjske dobe. Lillyjeve in Ptolemajeve zgodovinske tehnike umrljivosti hranimo samo v enciklopedičnem kontekstu in jih ne pretvorimo v uporabniške rezultate. Preslikava v 13 življenjskih področij ostaja odprta; finančni sklopi in zgodovinska smrtna tematika ostanejo ločeni.
+
+Viri: Valens, *Anthology* IV.12, https://zodiac.stream/library/valens/94-12-on-the-names-of-the-12-places-and-on-the-twelve-turning/ ; Ptolemy, *Tetrabiblos* IV.1–2 and IV.9, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/4C%2A.html ; Lilly, *Christian Astrology* I.7, https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/ .
