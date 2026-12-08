@@ -130,3 +130,42 @@ Za zdaj Ophiuchusu ne dodelimo zgodovinskega domicila, izgona, eksaltacije ali p
 
 To je začasna metodološka odločitev, dokler ne izdelamo ločene 13-ozvezdne tabele in zanjo določimo merila. »Ni določeno« pomeni odsotnost pravila v danem izročilu, ne astrološko nevtralnost planeta ali odsotnost simbolnega pomena.
 
+
+
+## Termini in obrazi: različna izročila in pomen »obraza«
+
+### Egipčanski in kaldejski termini
+
+Ptolemaj v *Tetrabiblos* I.20–21 primerja dva sistema terminov (tudi meja ali bounds):
+
+- **Egipčanski termini:** pet planetarnih odsekov znotraj vsakega 30-stopinjskega znamenja; dolžine in vrstni red vladarjev se spreminjajo od znamenja do znamenja. Ptolemaj pove, da v sprejeti egipčanski tabeli ne najde dosledne razlage vrstnega reda, vendar jo kljub temu ceni zaradi tradicije in primerov iz nativitet.
+- **Kaldejski termini:** drugačen vrstni red planetov, organiziran po trojnostih, z dolžinami 8°, 7°, 6°, 5° in 4° v vsakem znamenju. Tudi ta tabela je zgodovinska različica, ne univerzalno pravilo.
+
+Lilly v *Christian Astrology* I.18 navaja, da so se avtorji razlikovali, nato pa predstavi tabelo, ki jo označi kot ptolemajsko. Pri praktični primerjavi zato zapišimo natančno tabelo in tradicijo, namesto da aplikacija ponudi samo neoznačen izraz »termin«.
+
+### Planetarni obrazi in decani
+
+Lillyjeva tabela deli vsako 30-stopinjsko znamenje na tri 10-stopinjske dele in vsakemu delu pripiše vladarja obraza. Tako nastane 36 planetarnih obrazov, razporejenih v tradicionalnem planetarnem zaporedju. Firmik Maternik v *Mathesis* II.4 podaja planetarne vladarje treh decanov v vsakem od dvanajstih znamenj; to je primarni vir za starodavno razporeditev, ki jo je mogoče primerjati z Lillyjevo tabelo.
+
+Pomemben terminološki popravek: beseda **dekan** ima več zgodovinskih uporab. Egiptovski dekanalni zvezdni cikli niso preprosto enaki poznejšim 10-stopinjskim delom 12 znamenj. Poleg tega Ptolemaj v *Tetrabiblos* I.23 izraz »lastni obraz« uporablja za planetov odnos do Sonca ali Lune, ne za 10-stopinjski planetarni vladarski odsek, kakršnega prikazuje Lillyjeva tabela. V aplikaciji morata biti ti rabi jasno ločeni.
+
+Viri:
+
+- [Ptolemy, *Tetrabiblos*, I.20–21: egipčanski in kaldejski termini](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1b*.html)
+- [Ptolemy, *Tetrabiblos*, I.23: Ptolemajev pomen »lastnega obraza«](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1b*.html)
+- [Firmicus Maternus, *Mathesis*, II.4: planetarni vladarji decanov](https://penelope.uchicago.edu/Thayer/l/Roman/Texts/Firmicus_Maternus/Mathesis/2*.html)
+- [William Lilly, *Christian Astrology*, I.18: tabela terminov in obrazov](https://iapsop.com/ssoc/1659__lilly___christian_astrology.pdf#page=139)
+- Dorian Greenbaum, *The Daimon in Hellenistic Astrology*, poglavje 6, odsek o dekanih: [znanstvena razprava o različnih sistemih dekanov in Ptolemajevem izrazu »obraz«](https://gnosis.study/library/%D0%93%D0%BD%D0%BE%D0%B7%D0%B8%D1%81/%2B%20%D0%9D%D0%B5%20%D0%BE%20%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%81%D0%B5/ENG/Greenbaum%20D.G.%20-%20The%20Daimon%20in%20Hellenistic%20Astrology.%20Origins%20and%20Influence.pdf#page=249)
+
+### Predlagano pravilo za prikaz v BLINKITI
+
+- V **primerjalni tradicionalni karti** se termini in planetarni obrazi izračunajo po izbrani tabeli nad 30° znamenj. Privzeta zgodovinska izbira v tej fazi je Lillyjeva tabela, ki jo sam označi kot ptolemajsko; uporabnik mora videti ime tabele in vir.
+- Ptolemajev »lastni obraz« po I.23 ostane ločena tehnika in se ne prikaže kot sinonim Lillyjevih decanov.
+- V **astronomski karti BLINKITA 13** se 30-stopinjski termini in obrazi ne prenesejo samodejno na neenake meje ozvezdij.
+- Če želimo ponuditi 13-ozvezdno različico, je treba jo označiti kot **eksperimentalno pravilo BLINKITA**. Ena matematična možnost je sorazmerna preslikava: vsak položaj se pretvori v delež znotraj ozvezdja, meje izbrane 30°-tabele pa se preslikajo na enak delež loka ozvezdja. To ohrani zaporedje in razmerja tabel, vendar ne pomeni, da je tako pravilo zgodovinsko izpričano ali astronomsko odkrito. Zaradi neenakih širin ozvezdij bi bili odseki drugačnih dejanskih dolžin.
+- Dokler tega pravila ne primerjamo na kartah in jasno ne predstavimo kot modelno odločitev, aplikacija za Ophiuchusa in za 13-ozvezdno plast prikaže **»ni določeno po zgodovinski tabeli«**, ne izmišljenega vladarja termina ali obraza.
+
+### Kaj to pomeni za Ophiuchusa
+
+Ophiuchus nima klasičnih terminov ali planetarnega obraza v zgodovinski Lillyjevi tabeli, ker ta obsega dvanajst znamenj. Ophiuchusu zato ne pripišemo enega od sedmih planetov samo zato, da bi zapolnili prazno polje. Kiron ostane ločena simbolna vladavina po pravilu BLINKITA; ne postane samodejno vladar termina ali obraza.
+
