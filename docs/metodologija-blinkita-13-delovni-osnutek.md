@@ -820,3 +820,20 @@ To področje je uredniška zasnova Blinkite in **ni** zgodovinska trinajsta hiš
 **Uredniško pravilo za aplikacijo:** pri prikazu trinajstega področja naj bo jasno označeno »simbolna plast Blinkite«. Besedilo naj govori o možnem procesu povezovanja in ponovne orientacije, ne o usodi ali zdravstvenem rezultatu. Če uporabniški prikaz omenja Asklepija, naj pove, da gre za eno od antičnih identifikacij ozvezdja v Psevdo-Higinu.
 
 **Viri za enciklopedijo:** Arat, *Phaenomena*, https://ftp.theoi.com/Text/AratusPhaenomena.html ; Psevdo-Higin, *Astronomica* II.14, https://readancienttexts.com/hyginus/de_astronomia_libri_qvattuor/2 ; Ovid, *Fasti* VI.733–762, https://www.greekmythology.com/sources/ovid/fasti/6-late-june-asclepius-and-hippolytus .
+
+
+### 8.47 Tehnični pregled obstoječega kalkulatorja in meja natančnosti
+
+Pregled trenutne kode strani **13-zodiac.html** pokaže, da kalkulator položaje računa v brskalniku iz vgrajenih približnih orbitalnih elementov in krajših analitičnih formul. Koda pretvori čas rojstva v UT, izračuna geocentrične ekliptične dolžine ter jih z lastno približno funkcijo precesije preslika v okvir J2000, kjer jih razvrsti po tabeli sektorjev iz razdelka 1. Ascendent določa iz krajevnega časa, koordinat in lokalnega zvezdnega časa. To je obstoječa implementacija, ne Swiss Ephemeris ali neposreden izračun JPL Horizons. Koda na tej strani trenutno ne izračuna Kirona.
+
+**Dogovor za primerjave in naslednjo različico:**
+
+1. Astronomski vhod mora biti geocentrični ekliptični položaj z jasno zapisano epoho. Za razvrščanje po sedanji tabeli sektorjev se položaj in meje izrazita v istem okviru **J2000 ekliptika**; položaja ekliptika datuma se ne primerja neposredno z mejami J2000.
+2. Rojstni lokalni čas se pretvori v UT z zgodovinsko veljavnim časovnim pasom in poletnim časom. Kraj ter koordinate se uporabijo za Ascendent; geocentrični planetarni položaji niso odvisni od krajevne dolžine.
+3. Približne trenutne formule ostanejo označene kot približki, dokler jih ne primerjamo z neodvisno visoko natančno efemerido. Ne zapisujemo več, da so izhodne vrednosti »natančne« samo zato, ker se izračun ponovi.
+4. Kiron je treba izračunati iz ločenega vira, ki dejansko pokriva asteroid **(2060) Chiron**. JPL Horizons lahko poda numerično integrirane položaje; če se kliče neposredno iz spletne strani, se rojstni čas oziroma datum pošlje zunanji storitvi. Ker uporabniški podatki trenutno ostajajo v brskalniku, neposrednega klica s podatki obiskovalca ne uvajamo brez ločene, izrecne odločitve.
+5. Lokalni WebAssembly ovitek Swiss Ephemeris podpira Kirona, vendar je njegova odprta koda AGPL-3.0; Swiss Ephemeris ima tudi komercialno licenčno možnost. Pred vključitvijo take odvisnosti je treba določiti licenčno pot in preveriti licenco izbranega paketa ter efemeridnih datotek.
+
+**Uredniška meja:** obstoječi izpis aplikacije je mogoče ponoviti z obstoječo kodo, vendar je to preverjanje reproduktivnosti, ne neodvisna validacija astronomske natančnosti. Prejšnji primerjalni izračun iz pogovora ni referenčni standard in se ne prepisuje v uporabnikovo knjigo ali javno dokumentacijo. Osebnih rojstnih podatkov ne shranjujemo v ta metodološki dokument.
+
+Viri: NASA/JPL, [Approximate Positions of the Planets](https://ssd.jpl.nasa.gov/planets/approx_pos.html) in [Horizons API](https://ssd-api.jpl.nasa.gov/doc/horizons.html); [Stjarnhimlen, Planetary positions](https://www.stjarnhimlen.se/comp/ppcomp.html); Swiss Ephemeris, [programska dokumentacija in licenca](https://www.astro.com/swisseph/swephprg.pdf); [swisseph-js browser package](https://github.com/swisseph-js/swisseph/blob/main/packages/browser/README.md).
