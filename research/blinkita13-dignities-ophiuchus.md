@@ -251,3 +251,43 @@ Sorazmerno preslikavo tabel v loka ozvezdij lahko kasneje preučimo kot eksperim
 
 **Pravilo za vmesnik:** ob vsakem izpisu naj bo razvidno, ali uporabnik gleda astronomsko ozvezdje, tradicionalno 12-znamenjsko dostojanstvo ali simbolno interpretacijo BLINKITA 13. Izraz »ni določeno v tej tabeli« mora biti pojasnjen kot omejitev izbranega sistema, ne kot sodba o osebi ali planetu.
 
+
+
+## Protokol za preizkušanje novega pravila
+
+Če BLINKITA pozneje preslika tradicionalna dostojanstva v 13 neenakih ozvezdij, ta preslikava najprej ostane **hipoteza**, ne potrjeno pravilo. Za preizkus določimo tri ločene ravni:
+
+### A. Preverjanje astronomskega izračuna
+
+- Vnaprej določimo časovni standard, kraj, efemeride, koordinatni sistem in uporabljene meje ozvezdij.
+- Izbrane položaje primerjamo z neodvisno efemerido; posebej preverimo primere blizu meje ozvezdja, prestopne datume, časovni pas in poletni čas.
+- Zabeležimo sprejemljivo numerično odstopanje ter vsak primer, ki meji zaradi zaokroževanja.
+- Uspeh na tej ravni potrdi samo položaj telesa in izbrano mejo, ne pomena astrološke razlage.
+
+### B. Preverjanje doslednosti pravila
+
+- Objavimo tabelo za vseh 13 ozvezdij, formule, definicije dostojanstev in primere izračuna.
+- Dva neodvisna uporabnika ali programi ob istih vhodnih podatkih uporabijo pravilo brez dodatnega razlagalnega ugibanja.
+- Enako pravilo mora vrniti enak rezultat; nejasnosti se označijo kot odprte, ne popravljajo za posamezno karto.
+- Ta korak potrdi ponovljivost postopka, ne napovedne veljavnosti.
+
+### C. Preizkus interpretativne ali napovedne trditve
+
+Pred pregledom rezultatov vnaprej zapišemo:
+
+1. natančno trditev, ki jo novo pravilo napoveduje ali razločuje;
+2. primarni izid in način njegovega merjenja;
+3. kdo oziroma kateri podatki so vključeni ter merila za vključitev in izključitev;
+4. velikost vzorca, način ustavitve zbiranja podatkov in analizo;
+5. primerjavo z vnaprej določenim izhodiščem, na primer obstoječo 12-znamenjsko metodo;
+6. slepo vrednotenje, kadar je mogoče, da ocenjevalci ne poznajo uporabljene metode ali identitete osebe;
+7. neodvisen vzorec za ponovitev.
+
+Načrt in analizo zapišemo pred zbiranjem ali ogledom rezultatov; poznejše spremembe označimo kot raziskovalne. To je namen predhodne registracije, ki pomaga ločiti potrditveni preizkus od naknadnega iskanja vzorcev. Vir: [OSF · preregistration](https://help.osf.io/article/330-welcome-to-registrations).
+
+### Omejitev in pošten prikaz
+
+Carlsonova dvojno slepa študija iz leta 1985 je obravnavala določene trditve natalne astrologije in ujemanje rojstnih kart z osebnostnimi profili; ni preizkušala BLINKITE, Ophiuchusa ali predlagane preslikave dostojanstev. Zato je ne uporabljamo kot neposreden dokaz za ali proti BLINKITI 13. Je pa primer, zakaj je treba jasno določiti preizkušano trditev in zmanjšati pristranskost ocenjevanja. Vir: [Carlson, “A double-blind test of astrology,” *Nature* 318 (1985)](https://doi.org/10.1038/318419a0).
+
+Samo to, da razlaga človeku zveni osebno ali se ujema z enim življenjskim primerom, je lahko izhodišče za nadaljnje vprašanje, ne pa neodvisna potrditev splošnega pravila. V aplikaciji zato rezultat označimo kot **raziskovalni model**, dokler ni jasno preizkušen in ponovljen.
+
