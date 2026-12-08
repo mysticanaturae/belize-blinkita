@@ -217,3 +217,37 @@ Zlasti položaja v Ophiuchusu ne smemo označiti kot peregrin zgolj zato, ker ga
 4. V astronomski plasti BLINKITA 13 se točke ne dodelijo, dokler ni sprejeto, dokumentirano in preverjeno novo pravilo za vseh 13 neenakih ozvezdij.
 5. Ophiuchus je do takrat »ni določeno po Lillyjevi zgodovinski tabeli«, ne »peregrin« in ne »brez moči«.
 
+
+
+## Odločitev za BLINKITO: ločeni koordinatni in dostojanstveni sloji
+
+### Izhodišče
+
+Ptolemaj v *Tetrabiblos* I.17 izpelje domicil planetov iz svojega sistema **dvanajstih znamenj**. Lillyjeva tabela dostojanstev je prav tako razporejena po dvanajstih 30-stopinjskih znamenjih. Nasprotno IAU ozvezdje opredeli kot **območje neba z določeno mejo**; območja nimajo enake velikosti. Sončeva pot seka trinajst ozvezdij, med njimi Ophiuchus.
+
+Viri:
+
+- [Ptolemy, *Tetrabiblos*, I.17](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1b*.html)
+- [IAU: The Constellations](https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx)
+- [IAU: Frequently Asked Questions, ekliptika in Ophiuchus](https://www.iau.org/IAU/IAU/Astronomy-FAQs/FAQs.aspx)
+
+### Metodološka odločitev
+
+BLINKITA 13 bo položaje in dostojanstva prikazovala v treh jasno poimenovanih plasteh:
+
+1. **Astronomski položaj:** izračunana lega telesa glede na ekliptiko ter izbrano različico meja ozvezdij IAU. Ozvezdja so neenaka območja neba.
+2. **Tradicionalno dostojanstvo:** izračun po izbrani zgodovinski tabeli in njenem lastnem koordinatnem sistemu (npr. Lillyjeva primerjalna tabela v dvanajstih 30° znamenjih). Prikaz mora navesti uporabljeno tradicijo.
+3. **Simbolna razlaga BLINKITA 13:** opis, ki ga BLINKITA oblikuje za trinajst ozvezdij. Simbolni opis ne spreminja astronomskega položaja in sam po sebi ni dostojanstvo ali planetarna vladavina.
+
+### Pravilo brez samodejne preslikave
+
+Ne preslikamo 12-znamenjskih tabel domicilov, eksaltacij, trojnosti, terminov ali obrazov na 13 neenakih ozvezdij, dokler za to ni sprejeto ločeno, določeno in dokumentirano pravilo. Ophiuchus se v tradicionalni tabeli označi kot **»ni določeno v tej tabeli«**. Tega ne preimenujemo v peregrin in iz tega ne sklepamo, da je planet šibek ali brez simbolike.
+
+Kiron ostane simbolni vladar Ophiuchusa po dogovoru BLINKITA. Njegov astronomski položaj in simbolna vloga sta ločena od zgodovinskih dostojanstev. Kiron ne dobi Lillyjevih točk samo zato, ker mu BLINKITA pripisuje simbolno vladavino.
+
+### Status morebitne preslikave
+
+Sorazmerno preslikavo tabel v loka ozvezdij lahko kasneje preučimo kot eksperimentalno različico: položaj znotraj vsakega 30° znamenja bi se pretvoril v relativni delež, nato pa bi se stare meje preslikale na enak delež loka ozvezdja. Takšna metoda bi ohranila notranji vrstni red in razmerja odsekov, ne pa njihovih starih stopinjskih širin. To je matematična izbira, ne pravilo iz antičnih virov in ne astronomsko dejstvo. Zato za zdaj ne določa rezultata aplikacije.
+
+**Pravilo za vmesnik:** ob vsakem izpisu naj bo razvidno, ali uporabnik gleda astronomsko ozvezdje, tradicionalno 12-znamenjsko dostojanstvo ali simbolno interpretacijo BLINKITA 13. Izraz »ni določeno v tej tabeli« mora biti pojasnjen kot omejitev izbranega sistema, ne kot sodba o osebi ali planetu.
+
