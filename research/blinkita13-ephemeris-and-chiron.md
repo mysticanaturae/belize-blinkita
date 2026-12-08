@@ -4,7 +4,7 @@
 
 ## Separate three layers
 
-1. **Astronomical positions:** the chart pages now load the pinned `@astrologer/ephemera@0.4.1` browser module and its `1as-chiron` WebAssembly build. The code requests geocentric geometric ecliptic positions (`apparent: false`) for the Sun, Moon, planets, Pluto and Chiron, plus the Ascendant. The module reports ecliptic/equinox-of-date coordinates.
+1. **Astronomical positions:** the chart pages now load the pinned `@astrologer/ephemera@0.4.1` browser module and its `1as-chiron` WebAssembly build. The code requests geocentric apparent ecliptic positions (`apparent: false`) for the Sun, Moon, planets, Pluto and Chiron, plus the Ascendant. The module reports ecliptic/equinox-of-date coordinates.
 2. **BLINKITA constellation mapping:** positions are converted using the module's J2000 ayanamsa to the coordinate frame used by the existing BLINKITA constellation-sector boundaries, then mapped into the app's existing thirteen sectors and personal house sequence. Those boundaries and the 13-house design remain BLINKITA model choices; using an ephemeris does not make the interpretation a scientific result.
 3. **Symbolic Chiron rule:** BLINKITA assigns Chiron as a *symbolic* ruler of Ophiuchus, associated in this model with healing, learning through vulnerability and integration. This is a new BLINKITA interpretive rule, not an astronomical fact, ancient consensus, or claim that Chiron is physically located in Ophiuchus.
 
