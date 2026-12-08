@@ -169,3 +169,51 @@ Viri:
 
 Ophiuchus nima klasičnih terminov ali planetarnega obraza v zgodovinski Lillyjevi tabeli, ker ta obsega dvanajst znamenj. Ophiuchusu zato ne pripišemo enega od sedmih planetov samo zato, da bi zapolnili prazno polje. Kiron ostane ločena simbolna vladavina po pravilu BLINKITA; ne postane samodejno vladar termina ali obraza.
 
+
+
+## Točkovanje, peregrin in recepcija
+
+### Lillyjev pregled dostojanstev
+
+Lilly v *Christian Astrology* I.18 in v sklepni pregledni tabeli razloči **esencialna** dostojanstva (po znamenju oziroma stopinji) od **akcidentalnih** okoliščin (na primer hišni položaj, smer in hitrost gibanja, odnos do Sonca). Njegova esencialna utežena tabela določa:
+
+| Pričevanje v klasičnem sistemu | Lillyjeva vrednost |
+|---|---:|
+| Domicil | +5 |
+| Eksaltacija | +4 |
+| Trojnost | +3 |
+| Termin | +2 |
+| Obraz/dekan | +1 |
+| Izgon | −5 |
+| Padec | −4 |
+| Peregrin brez esencialnega dostojanstva | −5 |
+
+To je Lillyjev zgodovinski način urejanja presoje, ne fizikalna merska lestvica in ne dokaz, da ima planet v astronomskem smislu toliko »moči«. Dnevna/nočna pripadnost vpliva na izbrane vladarje trojnosti. Lilly tudi pojasni, da se planet z vsaj enim dostojanstvom v svoji stopinji ne imenuje peregrin; zato je treba pri presoji preveriti termine in obraze, ne le domicil in eksaltacijo.
+
+Vir: [William Lilly, *Christian Astrology*, I.18 in tabela fortitud in debilitet](https://iapsop.com/ssoc/1659__lilly___christian_astrology.pdf#page=139). Prepis poglavja: [I.18, *Of the Essentiall Dignities*](https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-18/).
+
+### Recepcija
+
+Lilly v I.19 definira recepcijo kot odnos, v katerem sta planeta v dostojanstvih drug drugega. Njegov primer recepcije po domicilu je Sonce v Ovnu in Mars v Levu. Recepcija je lahko tudi po trojnosti, terminu ali obrazu; Lilly recepcijo po domicilu označi kot najmočnejšo. V horarni presoji jo obravnava skupaj z aspekti in drugimi okoliščinami, ne kot samostojno zagotovilo izida.
+
+**Za aplikacijo:** recepcijo prikažemo kot odnos med konkretnima planetoma, navedemo vrsto dostojanstva, po kateri nastane, ter ločimo enostransko sprejemanje od vzajemne recepcije. Ne seštevamo je samodejno kot dodatnih točk obema planetoma, dokler ne določimo in dokumentiramo natančnega izračunskega pravila za izbrani Lillyjev postopek.
+
+Vir: [William Lilly, *Christian Astrology*, I.19: definicija recepcije](https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-19/).
+
+### Peregrin in »ni določeno«
+
+V Lillyjevi 12-znamenjski tabeli je planet peregrin, kadar v svojem položaju nima nobenega esencialnega dostojanstva. To je stanje **znotraj določenega zgodovinskega sistema**. Za BLINKITO zato veljata dve različni oznaki:
+
+- **Peregrin (Lilly):** izračunano samo v primerjalni 12-znamenjski tabeli in po njenih stopinjah.
+- **Ni določeno v 13-ozvezdnem modelu:** tabela BLINKITA 13 še nima pravila za ta položaj. To ne pomeni peregrina, odsotnosti simbolnega pomena ali šibkosti.
+
+Zlasti položaja v Ophiuchusu ne smemo označiti kot peregrin zgolj zato, ker ga zgodovinska tabela ne vsebuje. Kironova simbolna vladavina ostaja ločeno polje in ne odpravlja oznake »ni določeno« v dostojanstvenjih.
+
+### Pravilo prikaza in računanja
+
+1. Primerjalni Lillyjev izračun uporablja Lillyjevo navedeno tabelo in njene uteži; esencialne in akcidentalne okoliščine so ločene.
+2. Aplikacija naj pokaže posamezna pričevanja in njihov vir, ne samo enega združenega »rezultata moči«.
+3. Recepcija je relacijski podatek in se razloži ob aspektu oziroma presoji, ne kot planetarno znamenjsko dostojanstvo.
+4. V astronomski plasti BLINKITA 13 se točke ne dodelijo, dokler ni sprejeto, dokumentirano in preverjeno novo pravilo za vseh 13 neenakih ozvezdij.
+5. Ophiuchus je do takrat »ni določeno po Lillyjevi zgodovinski tabeli«, ne »peregrin« in ne »brez moči«.
+
