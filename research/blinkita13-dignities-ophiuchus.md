@@ -155,14 +155,14 @@ Viri:
 - [Ptolemy, *Tetrabiblos*, I.23: Ptolemajev pomen »lastnega obraza«](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1b*.html)
 - [Firmicus Maternus, *Mathesis*, II.4: planetarni vladarji decanov](https://penelope.uchicago.edu/Thayer/l/Roman/Texts/Firmicus_Maternus/Mathesis/2*.html)
 - [William Lilly, *Christian Astrology*, I.18: tabela terminov in obrazov](https://iapsop.com/ssoc/1659__lilly___christian_astrology.pdf#page=139)
-- Dorian Greenbaum, *The Daimon in Hellenistic Astrology*, poglavje 6, odsek o dekanih: [znanstvena razprava o različnih sistemih dekanov in Ptolemajevem izrazu »obraz«](https://gnosis.study/library/%D0%93%D0%BD%D0%BE%D0%B7%D0%B8%D1%81/%2B%20%D0%9D%D0%B5%20%D0%BE%20%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%81%D0%B5/ENG/Greenbaum%20D.G.%20-%20The%20Daimon%20in%20Hellenistic%20Astrology.%20Origins%20and%20Influence.pdf#page=249)
+- Dorian Greenbaum, *The Daimon in Hellenistic Astrology*, poglavje 6, odsek o dekanih: [znanstvena razprava o različnih sistemih dekanov in Ptolemajevem izrazu »obraz«](https://gnosis.study/library/%D0%93%D0%BD%D0%BE%D0%B7%D0%B8%D1%81/%2B%20%D0%9D%D0%B5%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%BE%20%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%81%D0%B5/ENG/Greenbaum%20D.G.%20-%20The%20Daimon%20in%20Hellenistic%20Astrology.%20Origins%20and%20Influence.pdf#page=249)
 
 ### Predlagano pravilo za prikaz v BLINKITI
 
 - V **primerjalni tradicionalni karti** se termini in planetarni obrazi izračunajo po izbrani tabeli nad 30° znamenj. Privzeta zgodovinska izbira v tej fazi je Lillyjeva tabela, ki jo sam označi kot ptolemajsko; uporabnik mora videti ime tabele in vir.
 - Ptolemajev »lastni obraz« po I.23 ostane ločena tehnika in se ne prikaže kot sinonim Lillyjevih decanov.
 - V **astronomski karti BLINKITA 13** se 30-stopinjski termini in obrazi ne prenesejo samodejno na neenake meje ozvezdij.
-- Če želimo ponuditi 13-ozvezdno različico, je treba jo označiti kot **eksperimentalno pravilo BLINKITA**. Ena matematična možnost je sorazmerna preslikava: vsak položaj se pretvori v delež znotraj ozvezdja, meje izbrane 30°-tabele pa se preslikajo na enak delež loka ozvezdja. To ohrani zaporedje in razmerja tabel, vendar ne pomeni, da je tako pravilo zgodovinsko izpričano ali astronomsko odkrito. Zaradi neenakih širin ozvezdij bi bili odseki drugačnih dejanskih dolžin.
+- Če želimo ponuditi 13-ozvezdno različico, jo je treba označiti kot **eksperimentalno pravilo BLINKITA**. Ena matematična možnost je sorazmerna preslikava: vsak položaj se pretvori v delež znotraj ozvezdja, meje izbrane 30°-tabele pa se preslikajo na enak delež loka ozvezdja. To ohrani zaporedje in razmerja tabel, vendar ne pomeni, da je tako pravilo zgodovinsko izpričano ali astronomsko odkrito. Zaradi neenakih širin ozvezdij bi bili odseki drugačnih dejanskih dolžin.
 - Dokler tega pravila ne primerjamo na kartah in jasno ne predstavimo kot modelno odločitev, aplikacija za Ophiuchusa in za 13-ozvezdno plast prikaže **»ni določeno po zgodovinski tabeli«**, ne izmišljenega vladarja termina ali obraza.
 
 ### Kaj to pomeni za Ophiuchusa
