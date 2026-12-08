@@ -207,7 +207,7 @@ V Lillyjevi 12-znamenjski tabeli je planet peregrin, kadar v svojem položaju ni
 - **Peregrin (Lilly):** izračunano samo v primerjalni 12-znamenjski tabeli in po njenih stopinjah.
 - **Ni določeno v 13-ozvezdnem modelu:** tabela BLINKITA 13 še nima pravila za ta položaj. To ne pomeni peregrina, odsotnosti simbolnega pomena ali šibkosti.
 
-Zlasti položaja v Ophiuchusu ne smemo označiti kot peregrin zgolj zato, ker ga zgodovinska tabela ne vsebuje. Kironova simbolna vladavina ostaja ločeno polje in ne odpravlja oznake »ni določeno« v dostojanstvenjih.
+Zlasti položaja v Ophiuchusu ne smemo označiti kot peregrin zgolj zato, ker ga zgodovinska tabela ne vsebuje. Kironova simbolna vladavina ostaja ločeno polje in ne odpravlja oznake »ni določeno« v dostojanstvih.
 
 ### Pravilo prikaza in računanja
 
