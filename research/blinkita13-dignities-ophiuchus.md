@@ -86,3 +86,47 @@ Preden se pravilo uporabi za napovedi ali oceno »natančnosti«, je treba dolo�
 1. Dorotheus of Sidon, *Carmen Astrologicum*, I.1, prevod Zodiac Stream: [poglavje o trojnostih in njihovih vladarjih](https://zodiac.stream/library/carmen/2-1-knowledge-of-the-seven-by-longitude-and-latitude-and-the/).
 2. Claudius Ptolemy, *Tetrabiblos*, I.17–18, prevod/izdaja na LacusCurtius, University of Chicago: [hiše planetov in trojnosti](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1b*.html).
 3. William Lilly, *Christian Astrology* (1647), I.7, prepis prve izdaje: [dvanajst hiš in njihove teme](https://theemeraldtablet.com/books/lilly-christian-astrology-1647/book-1-chapter-7/).
+
+
+## Domicil, izgon, eksaltacija in padec
+
+### Zgodovinska plast
+
+V *Tetrabiblos* I.17 Ptolemaj razlaga klasične domicilne pare kot razporeditev sedmih planetov po dvanajstih znamenjih: Sonce ima Lev, Luna Raka; Saturn Kozoroga in Vodnarja; Jupiter Strelca in Ribi; Mars Škorpijona in Ovna; Venera Tehtnico in Bika; Merkur Dvojčka in Devico. Njegova razlaga se opira na starodavno kozmologijo, naravo planetov, njihovo oddaljenost od svetil in geometrijske odnose med znamenji. To je zgodovinska razlaga sistema, ne sodobna astronomska razlaga vpliva.
+
+Eksaltacije in nasprotni padec so obravnavani v *Tetrabiblos* I.19. Ptolemaj utemeljuje več položajev z letnim ciklom, naraščanjem ali upadanjem svetlobe in toplote. Klasični pari eksaltacija/padec so:
+
+| Planet | Eksaltacija | Padec |
+|---|---|---|
+| Sonce | Oven | Tehtnica |
+| Luna | Bik | Škorpijon |
+| Jupiter | Rak | Kozorog |
+| Mars | Kozorog | Rak |
+| Venera | Ribi | Devica |
+| Merkur | Devica | Ribi |
+| Saturn | Tehtnica | Oven |
+
+Lilly v *Christian Astrology*, I.18, dostojanstva obravnava kot tehtane točke: domicil 5, eksaltacija 4, trojnost 3, termin 2 in obraz 1; za izgon in padec navaja oslabitve. Izrecno pove, da so se grška, arabska in indijska izročila razlikovala, svojo tabelo pa predstavi kot ptolemajsko. Tako sta Lilly in Ptolemaj uporabna za zgodovinsko referenco, vendar njunih tabel ne smemo združiti z drugimi različicami brez oznake.
+
+Vira:
+
+- [Ptolemy, *Tetrabiblos*, I.17–19](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1b*.html)
+- [William Lilly, *Christian Astrology*, I.18, sken prve izdaje](https://iapsop.com/ssoc/1659__lilly___christian_astrology.pdf#page=139)
+
+### Koordinatna razlika, pomembna za BLINKITO
+
+Tradicionalna tabela pripisuje dostojanstva 12 znamenjem in njihovim stopinjam. BLINKITA pa za astronomski prikaz uporablja dejanske meje 13 ozvezdij, ki niso enaka 12 sektorjem po 30°. Zato:
+
+1. **Primerjalni tradicionalni izračun** ostane v izbranem zgodovinskem/tropskem zodiakalnem sistemu in uporabi njegovo izvirno tabelo.
+2. **Astronomski prikaz BLINKITA 13** uporablja položaj planeta glede na izbrano mejo ozvezdij IAU.
+3. Aplikacija ne sme prikazati tradicionalnega domicila, izgona, eksaltacije ali padca kot da gre za lastnost astronomskega ozvezdja, če ni izrecno določena in dokumentirana preslikava.
+4. Če bo BLINKITA nekoč oblikovala lastno tabelo za 13 ozvezdij, mora biti prikazana kot nova raziskovalna pravila BLINKITA, ne kot ptolemajska ali Lillyjeva dostojanstva. Najprej je treba določiti, kako se meri položaj znotraj neenakih ozvezdij in na kateri vir ali dosledno načelo se opira dodelitev.
+
+Ta ločitev ne zavrača tradicionalne tehnike: omogoči vzporedno primerjavo dveh različnih sistemov brez mešanja koordinat in pomenov.
+
+### Pravilo BLINKITA za Ophiuchusa
+
+Za zdaj Ophiuchusu ne dodelimo zgodovinskega domicila, izgona, eksaltacije ali padca. V zgodovinski tabeli je označen kot **ni določen v tem viru**. Po dogovoru projekta Kiron ostane **simbolni vladar Ophiuchusa** v ločenem polju; to ne podeli Kironu domicilnih točk in ne pomeni, da je Kiron tradicionalni vladar Ophiuchusa.
+
+To je začasna metodološka odločitev, dokler ne izdelamo ločene 13-ozvezdne tabele in zanjo določimo merila. »Ni določeno« pomeni odsotnost pravila v danem izročilu, ne astrološko nevtralnost planeta ali odsotnost simbolnega pomena.
+
